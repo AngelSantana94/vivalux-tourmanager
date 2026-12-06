@@ -1,0 +1,28 @@
+{
+  "header": {
+    "adminPanel": "Administration panel"
+  },
+  "menu": {
+    "metrics": "Metrics",
+    "guides": "Guides",
+    "calendar": "Calendar",
+    "availability": "Availability",
+    "directory": "Directory",
+    "billing": "Billing",
+    "invoice": "Invoice",
+    "voucher": "Voucher",
+    "voucherAdmin": "Voucher admin",
+    "profile": "Profile"
+  },
+  "actions": {
+    "collapseMenu": "Collapse menu",
+    "expandMenu": "Expand menu"
+  },
+  "theme": {
+    "dark": "Dark theme",
+    "light": "Light theme",
+    "activateDark": "Enable dark theme",
+    "switchLight": "Switch to light theme",
+    "switchDark": "Switch to dark theme"
+  }
+}

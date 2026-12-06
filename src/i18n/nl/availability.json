@@ -1,0 +1,65 @@
+{
+  "page": {
+    "title": "Mijn beschikbaarheid",
+    "subtitle": "Geef aan wanneer je tours kunt aannemen.",
+    "infoTooltip": "Geef de coördinatie door op welke dagen je bij voorkeur werkt en blokkeer de dagen waarop je niet beschikbaar bent wegens vakantie, rust of persoonlijke verplichtingen.",
+    "noGuide": "We vinden geen gidsprofiel dat aan je account is gekoppeld, dus je kunt nog geen beschikbaarheid doorgeven."
+  },
+  "actions": {
+    "add": "Beschikbaarheid toevoegen",
+    "block": "Data blokkeren",
+    "note": "Notitie toevoegen"
+  },
+  "status": {
+    "available": "Beschikbaar",
+    "blocked": "Geblokkeerd",
+    "unmarked": "Niet ingesteld",
+    "availableAM": "Besch. AM",
+    "availablePM": "Besch. PM"
+  },
+  "stats": {
+    "days_one": "{{count}} dag",
+    "days_other": "{{count}} dagen",
+    "editHint": "Gebruik de knoppen hierboven om te bewerken",
+    "editTooltip": "Om data toe te voegen of te blokkeren, klik je op de knoppen hierboven: 'Beschikbaarheid toevoegen' of 'Data blokkeren'."
+  },
+  "calendar": {
+    "prevMonth": "Vorige maand",
+    "nextMonth": "Volgende maand"
+  },
+  "how": {
+    "title": "Hoe werkt het?",
+    "step1": "Klik op \"Beschikbaarheid toevoegen\" om de status van een dag te wijzigen.",
+    "step2": "Voeg beschikbaarheid toe of blokkeer data.",
+    "step3": "Sla je wijzigingen op."
+  },
+  "picker": {
+    "back": "Terug",
+    "titleAdd": "Beschikbaarheid toevoegen",
+    "titleBlock": "Beschikbaarheid blokkeren",
+    "hintAvailable": "Tik op de dagen waarop je kunt werken. Je kunt meerdere losse dagen kiezen.",
+    "hintBlocked": "Tik op de dagen die je wilt blokkeren (vakantie, enz.). Je kunt meerdere losse dagen kiezen.",
+    "shiftLabel": "Kies dagdeel:",
+    "shiftAM": "Ochtend (AM)",
+    "shiftPM": "Middag (PM)",
+    "shiftFull": "Hele dag",
+    "shiftNote": "Het gekozen dagdeel geldt voor alle dagen die je aanduidt.",
+    "confirm": "Bevestigen ({{total}})",
+    "titleNote": "Notitie toevoegen",
+    "hintNote": "Tik op een dag om een notitie te schrijven",
+    "confirmNotes": "Notities bevestigen ({{total}})",
+    "saveError": "Opslaan is mislukt. Probeer het opnieuw."
+  },
+  "noteModal": {
+    "label": "Jouw notitie",
+    "placeholder": "Bijv. Geblokkeerd vanwege een familie-evenement",
+    "save": "Opslaan",
+    "delete": "Notitie verwijderen",
+    "close": "Sluiten"
+  },
+  "notes": {
+    "title": "Notities",
+    "empty": "Je hebt deze maand geen notities",
+    "hasNote": "Dag met notitie"
+  }
+}

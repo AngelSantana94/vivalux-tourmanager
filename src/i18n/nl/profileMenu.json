@@ -1,0 +1,36 @@
+{
+  "errors": {
+    "notImage": "Het geselecteerde bestand is geen afbeelding.",
+    "imageTooLarge": "De afbeelding mag niet groter zijn dan 5 MB.",
+    "avatarUpdate": "Fout bij het bijwerken van de profielfoto:",
+    "requiredFields": "Vul alle velden in.",
+    "passwordMismatch": "De wachtwoorden komen niet overeen.",
+    "passwordMinLength": "Minimaal {{min}} tekens."
+  },
+  "avatarAlt": "Profielfoto",
+  "user": "Gebruiker",
+  "admin": "Beheerder",
+  "theme": {
+    "title": "Thema",
+    "light": "Licht",
+    "dark": "Donker",
+    "auto": "Automatisch"
+  },
+  "actions": {
+    "editProfile": "Profiel bewerken",
+    "changePassword": "Wachtwoord wijzigen",
+    "signOut": "Uitloggen"
+  },
+  "edit": {
+    "title": "Mijn profiel",
+    "name": "Naam",
+    "save": "Wijzigingen opslaan"
+  },
+  "password": {
+    "title": "Beveiliging",
+    "subtitle": "Werk je aanmeldwachtwoord bij",
+    "new": "Nieuw wachtwoord",
+    "confirm": "Bevestig wachtwoord",
+    "update": "Wachtwoord bijwerken"
+  }
+}

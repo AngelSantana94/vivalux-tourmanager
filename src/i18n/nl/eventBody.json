@@ -1,0 +1,77 @@
+{
+  "unassigned": "Niet toegewezen",
+  "finalizedNotice": "Tour afgerond · bewerken is vergrendeld",
+  "slotLabels": {
+    "lead": "Hoofdgids",
+    "backup1": "Back-up 1",
+    "backup2": "Back-up 2",
+    "backup3": "Back-up 3"
+  },
+  "roles": {
+    "lead": "Hoofdgids",
+    "backup1": "Back-up 1",
+    "backup2": "Back-up 2",
+    "backup3": "Back-up 3"
+  },
+  "status": {
+    "pending": "In afwachting",
+    "accepted": "Bevestigd",
+    "rejected": "Geweigerd",
+    "cancelled": "Geannuleerd"
+  },
+  "errors": {
+    "unexpected": "Onverwachte fout",
+    "sendInvite": "De uitnodiging kon niet worden verzonden"
+  },
+  "guideRow": {
+    "whatsappTitle": "WhatsApp van {{name}}",
+    "whatsappAria": "WhatsApp van {{name}} openen",
+    "inviteSent": "Verzoek verzonden · opnieuw sturen",
+    "sendInvite": "Verzoek versturen",
+    "accept": "Accepteren",
+    "reject": "Weigeren",
+    "confirm": "Bevestigen",
+    "remove": "{{label}} verwijderen",
+    "rejectedBy": "Geweigerd: {{name}}",
+    "aGuide": "een gids",
+    "loadingAvailability": "Beschikbaarheid laden..."
+  },
+  "photos": {
+    "none": "Geen foto's"
+  },
+  "photoReview": {
+    "title": "Fotocontrole",
+    "finishedOn": "Afgerond op {{date}}",
+    "noGuidesNoPhotos": "Deze tour heeft geen gidsen of foto's.",
+    "paxPhoto": "Pax-foto",
+    "voucher": "Voucher",
+    "formerGuide": "Gids (niet meer toegewezen)"
+  },
+  "tourInfo": {
+    "title": "Tourinfo",
+    "provider": "Leverancier",
+    "operator": "Operator",
+    "tourType": "Type tour",
+    "meetingPoint": "Ontmoetingspunt",
+    "courier": "Reisleider",
+    "notes": "Opmerkingen",
+    "pax": "Pax",
+    "meetingPointPlaceholder": "Ontmoetingspunt",
+    "phonePlaceholder": "Telefoon (34 600...)",
+    "notesPlaceholder": "Opmerkingen...",
+    "noNotes": "Geen opmerkingen",
+    "worksWithOperator": "Werken met deze operator",
+    "otherCouriers": "Andere reisleiders",
+    "whatsappContact": "Contact via WhatsApp",
+    "whatsappContactWithPhone": "Contact via WhatsApp: {{phone}}",
+    "visit": "Bezoek of tour",
+    "lunch": "Lunch",
+    "dinner": "Diner",
+    "transport": "Vervoer",
+    "transportContact": "Contact vervoer"
+  },
+  "guides": {
+    "title": "Toegewezen gidsen",
+    "subtitle": "Hoofdgids en back-ups van de tour"
+  }
+}

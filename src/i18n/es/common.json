@@ -1,0 +1,11 @@
+{
+  "or": "o",
+  "language": {
+    "label": "Idioma"
+  },
+  "legal": {
+    "cookies": "Cookies",
+    "privacy": "Privacidad",
+    "terms": "Términos y condiciones"
+  }
+}

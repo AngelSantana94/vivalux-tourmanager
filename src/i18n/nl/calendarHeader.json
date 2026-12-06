@@ -1,0 +1,26 @@
+{
+  "navigation": {
+    "previous": "Vorige",
+    "next": "Volgende",
+    "today": "Vandaag"
+  },
+  "view": {
+    "week": "Week",
+    "day": "Dag"
+  },
+  "filters": {
+    "city": "Stad:",
+    "allCities": "Alle",
+    "provider": "Aanbieder:",
+    "allProviders": "Alle",
+    "operator": "Operator:",
+    "allOperators": "Alle",
+    "source": "Bron:",
+    "emptyTgb": "Lege TGB"
+  },
+  "source": {
+    "all": "Alle",
+    "externalPlatforms": "Externe platforms",
+    "tgb": "Tu Guía en Brujas"
+  }
+}

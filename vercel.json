@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/vouchers/**/*.ts": {
+      "includeFiles": "src/assets/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Vivalux-TourManager ",
+  "short_name": "Vivalux-TourManager",
+  "description": "Gestión de tours y reservas para VIVALUX-TOURS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.avif",
+      "sizes": "192x192",
+      "type": "image/avif",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.avif",
+      "sizes": "512x512",
+      "type": "image/avif",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/tour-manager-icon.avif",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

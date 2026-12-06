@@ -1,0 +1,77 @@
+{
+  "unassigned": "Unassigned",
+  "finalizedNotice": "Tour finished · editing is locked",
+  "slotLabels": {
+    "lead": "Lead guide",
+    "backup1": "Backup 1",
+    "backup2": "Backup 2",
+    "backup3": "Backup 3"
+  },
+  "roles": {
+    "lead": "Lead",
+    "backup1": "Backup 1",
+    "backup2": "Backup 2",
+    "backup3": "Backup 3"
+  },
+  "status": {
+    "pending": "Pending",
+    "accepted": "Confirmed",
+    "rejected": "Declined",
+    "cancelled": "Cancelled"
+  },
+  "errors": {
+    "unexpected": "Unexpected error",
+    "sendInvite": "The invitation could not be sent"
+  },
+  "guideRow": {
+    "whatsappTitle": "WhatsApp for {{name}}",
+    "whatsappAria": "Open WhatsApp for {{name}}",
+    "inviteSent": "Request sent · resend",
+    "sendInvite": "Send request",
+    "accept": "Accept",
+    "reject": "Decline",
+    "confirm": "Confirm",
+    "remove": "Remove {{label}}",
+    "rejectedBy": "Declined: {{name}}",
+    "aGuide": "a guide",
+    "loadingAvailability": "Loading availability..."
+  },
+  "photos": {
+    "none": "No photos"
+  },
+  "photoReview": {
+    "title": "Photo review",
+    "finishedOn": "Finished on {{date}}",
+    "noGuidesNoPhotos": "This tour has no guides or photos.",
+    "paxPhoto": "Pax photo",
+    "voucher": "Voucher",
+    "formerGuide": "Guide (no longer assigned)"
+  },
+  "tourInfo": {
+    "title": "Tour info",
+    "provider": "Provider",
+    "operator": "Operator",
+    "tourType": "Tour type",
+    "meetingPoint": "Meeting point",
+    "courier": "Tour leader",
+    "notes": "Notes",
+    "pax": "Pax",
+    "meetingPointPlaceholder": "Meeting point",
+    "phonePlaceholder": "Phone (34 600...)",
+    "notesPlaceholder": "Notes...",
+    "noNotes": "No notes",
+    "worksWithOperator": "Work with this operator",
+    "otherCouriers": "Other tour leaders",
+    "whatsappContact": "Contact via WhatsApp",
+    "whatsappContactWithPhone": "Contact via WhatsApp: {{phone}}",
+    "visit": "Visit or tour",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "transport": "Transport",
+    "transportContact": "Transport contact"
+  },
+  "guides": {
+    "title": "Assigned guides",
+    "subtitle": "Lead and backups for the tour"
+  }
+}

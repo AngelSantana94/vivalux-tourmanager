@@ -1,0 +1,19 @@
+{
+  "period": "slot",
+  "days": {
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat",
+    "sun": "Sun"
+  },
+  "empty": "No tours this week",
+  "card": {
+    "unknownOperator": "Unidentified operator",
+    "noOperator": "No operator",
+    "flagAlt": "Flag of Spain",
+    "pax": "pax: {{pax}}"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "period": "dagdeel",
+  "days": {
+    "mon": "ma",
+    "tue": "di",
+    "wed": "wo",
+    "thu": "do",
+    "fri": "vr",
+    "sat": "za",
+    "sun": "zo"
+  },
+  "empty": "Geen tours deze week",
+  "card": {
+    "unknownOperator": "Onbekende operator",
+    "noOperator": "Geen operator",
+    "flagAlt": "Vlag van Spanje",
+    "pax": "pax: {{pax}}"
+  }
+}

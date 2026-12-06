@@ -1,0 +1,180 @@
+{
+  "header": {
+    "title": "Billing",
+    "overview": "Overview",
+    "yourBilling": "Your billing"
+  },
+  "monthSelector": {
+    "label": "Select month"
+  },
+  "loading": {
+    "loading": "Loading...",
+    "loadingData": "Loading data..."
+  },
+  "errors": {
+    "loadBilling": "Could not load billing.",
+    "loadYourBilling": "Could not load your billing.",
+    "loadProfile": "Could not load your profile.",
+    "guideProfileNotFound": "Your guide profile was not found."
+  },
+  "kpis": {
+    "toursCompleted": "Tours completed",
+    "invoiced": "Invoiced",
+    "guidePayments": "Guide payments",
+    "providerShare": "Provider share",
+    "coordination": "Coordination",
+    "asLeadGuide": "as lead guide",
+    "yourMonthlyPayment": "Your payment this month"
+  },
+  "provider": {
+    "title": "By provider",
+    "name": "Provider",
+    "tours": "Tours",
+    "invoiced": "Invoiced",
+    "share": "Their share",
+    "noProvider": "No provider"
+  },
+  "tourDetail": {
+    "title": "Tour details",
+    "addTourManually": "Add tour manually",
+    "manualTourDisabled": "Will be connected to the vouchers module",
+    "date": "Date",
+    "serviceId": "Service ID",
+    "tour": "Tour",
+    "provider": "Provider",
+    "operator": "Operator",
+    "leadGuide": "Lead guide",
+    "totalTour": "Tour total",
+    "guidePayment": "Guide payment",
+    "providerShare": "Provider share",
+    "coordination": "Coordination",
+    "noGuide": "No guide",
+    "yourPayment": "Your payment",
+    "monthlyTotal": "Monthly total"
+  },
+  "empty": {
+    "noTours": "No tours completed this month"
+  },
+  "vouchers": {
+    "title": "Generate your Voucher",
+    "adminTitle": "Admin voucher",
+    "generated": "Voucher generated",
+
+    "tabs": {
+      "voucher": "Voucher",
+      "history": "History"
+    },
+
+    "history": {
+      "title": "History",
+      "monthLabel": "History month",
+      "showAll": "Show all",
+      "noneInMonth": "There are no vouchers this month.",
+      "noneYet": "There are no vouchers yet.",
+      "loadError": "Could not load the history.",
+      "openError": "Could not open the voucher.",
+      "deleteVoucher": "Delete voucher"
+    },
+
+    "form": {
+      "companyOrRecipient": "Company or recipient",
+      "nif": "Tax ID (NIF)",
+      "address": "Address",
+      "postalCodeCity": "Postal code and city",
+      "tourGuide": "Tour guide",
+      "concept": "Description",
+      "amount": "Amount (€)",
+      "pax": "Pax",
+      "guideInCharge": "Guide in charge",
+      "exampleConcept": "E.g. Guided tour in Bruges",
+      "addRadios": "Add radios",
+      "radiosQuantity": "Number of radios",
+      "radiosUnitPrice": "Price per unit",
+      "removeRadios": "Remove radios"
+    },
+
+    "exp": {
+      "title": "EXP",
+      "chooseTour": "Choose tour",
+      "writeManually": "Type manually",
+      "tourDay": "Tour day",
+      "tour": "Tour",
+      "loadingTours": "Loading tours…",
+      "noToursThatDay": "No tours that day",
+      "selectTour": "Select a tour",
+      "noOperator": "No operator",
+      "noName": "No name",
+      "noId": "no ID",
+      "cancelled": "Cancelled",
+      "expLabel": "EXP"
+    },
+
+    "sections": {
+      "to": "TO",
+      "description": "Description",
+      "localGuide": "Local guide",
+      "from": "FROM"
+    },
+
+    "to": {
+      "company": "Company",
+      "businessNameOptional": "Legal name (optional)",
+      "address": "Address",
+      "city": "City",
+      "postalCode": "Postal code",
+      "type": "Type",
+      "number": "Number"
+    },
+
+    "description": {
+      "description": "Description",
+      "descriptionNumber": "Description {{number}}",
+      "amount": "Amount (€)",
+      "remove": "Remove description",
+      "add": "Add description",
+      "total": "TOTAL"
+    },
+
+    "localGuide": {
+      "label": "Local guide",
+      "number": "Local guide {{number}}",
+      "remove": "Remove local guide",
+      "add": "Add Local Guide"
+    },
+
+    "from": {
+      "name": "Name",
+      "btw": "BTW",
+      "email": "Email",
+      "phone": "Phone",
+      "city": "City",
+      "change": "Change",
+      "savedMessage": "It is saved with your account when you generate the voucher and filled in automatically next time."
+    },
+
+    "actions": {
+      "generate": "Generate",
+      "generating": "Generating voucher…",
+      "share": "Share",
+      "download": "Download",
+      "delete": "Delete",
+      "clearWindow": "Clear window",
+      "addNew": "Add new",
+      "chooseFromList": "Choose from list",
+      "selectOption": "Select an option"
+    },
+
+    "messages": {
+      "generationError": "Generation failed. Please try again.",
+      "deleteError": "Could not delete the voucher.",
+      "deleteConfirmation": "This will permanently delete the voucher. Continue?",
+      "linkCopied": "Link copied to clipboard",
+      "paymentVoucherTitle": "Payment Voucher",
+      "paymentVoucherText": "Please find the proof of payment attached.",
+      "voucherTitle": "Voucher",
+      "voucherText": "Please find the voucher attached.",
+      "adminOnly": "This section is for administrators only.",
+      "toursLoadError": "Could not load the tours for that day."
+    }
+  }
+}

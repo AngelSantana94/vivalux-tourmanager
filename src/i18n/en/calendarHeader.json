@@ -1,0 +1,26 @@
+{
+  "navigation": {
+    "previous": "Previous",
+    "next": "Next",
+    "today": "Today"
+  },
+  "view": {
+    "week": "Week",
+    "day": "Day"
+  },
+  "filters": {
+    "city": "City:",
+    "allCities": "All",
+    "provider": "Provider:",
+    "allProviders": "All",
+    "operator": "Operator:",
+    "allOperators": "All",
+    "source": "Source:",
+    "emptyTgb": "Empty TGB"
+  },
+  "source": {
+    "all": "All",
+    "externalPlatforms": "External platforms",
+    "tgb": "Tu Guía en Brujas"
+  }
+}

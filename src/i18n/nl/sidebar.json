@@ -1,0 +1,28 @@
+{
+  "header": {
+    "adminPanel": "Beheerpaneel"
+  },
+  "menu": {
+    "metrics": "Statistieken",
+    "guides": "Gidsen",
+    "calendar": "Kalender",
+    "availability": "Beschikbaarheid",
+    "directory": "Adresboek",
+    "billing": "Facturatie",
+    "invoice": "Factuur",
+    "voucher": "Voucher",
+    "voucherAdmin": "Voucherbeheer",
+    "profile": "Profiel"
+  },
+  "actions": {
+    "collapseMenu": "Menu inklappen",
+    "expandMenu": "Menu uitklappen"
+  },
+  "theme": {
+    "dark": "Donker thema",
+    "light": "Licht thema",
+    "activateDark": "Donker thema inschakelen",
+    "switchLight": "Overschakelen naar licht thema",
+    "switchDark": "Overschakelen naar donker thema"
+  }
+}

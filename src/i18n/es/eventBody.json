@@ -1,0 +1,77 @@
+{
+  "unassigned": "Sin asignar",
+  "finalizedNotice": "Tour finalizado · la edición está bloqueada",
+  "slotLabels": {
+    "lead": "Guía titular",
+    "backup1": "Back-up 1",
+    "backup2": "Back-up 2",
+    "backup3": "Back-up 3"
+  },
+  "roles": {
+    "lead": "Titular",
+    "backup1": "Back-up 1",
+    "backup2": "Back-up 2",
+    "backup3": "Back-up 3"
+  },
+  "status": {
+    "pending": "Pendiente",
+    "accepted": "Confirmado",
+    "rejected": "Rechazó",
+    "cancelled": "Cancelado"
+  },
+  "errors": {
+    "unexpected": "Error inesperado",
+    "sendInvite": "No se pudo enviar la invitación"
+  },
+  "guideRow": {
+    "whatsappTitle": "WhatsApp de {{name}}",
+    "whatsappAria": "Abrir WhatsApp de {{name}}",
+    "inviteSent": "Solicitud enviada · reenviar",
+    "sendInvite": "Enviar solicitud",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "confirm": "Confirmar",
+    "remove": "Quitar {{label}}",
+    "rejectedBy": "Rechazó: {{name}}",
+    "aGuide": "un guía",
+    "loadingAvailability": "Cargando disponibilidad..."
+  },
+  "photos": {
+    "none": "Sin fotos"
+  },
+  "photoReview": {
+    "title": "Revisión de fotos",
+    "finishedOn": "Finalizado el {{date}}",
+    "noGuidesNoPhotos": "Este tour no tiene guías ni fotos.",
+    "paxPhoto": "Foto de pax",
+    "voucher": "Voucher",
+    "formerGuide": "Guía (ya no asignado)"
+  },
+  "tourInfo": {
+    "title": "Tour info",
+    "provider": "Proveedor",
+    "operator": "Operador",
+    "tourType": "Tipo de tour",
+    "meetingPoint": "Punto encuentro",
+    "courier": "Guía correo",
+    "notes": "Observaciones",
+    "pax": "Pax",
+    "meetingPointPlaceholder": "Punto de encuentro",
+    "phonePlaceholder": "Teléfono (34 600...)",
+    "notesPlaceholder": "Notas...",
+    "noNotes": "Sin notas",
+    "worksWithOperator": "Trabajan con este operador",
+    "otherCouriers": "Otros guías correo",
+    "whatsappContact": "Contactar por WhatsApp",
+    "whatsappContactWithPhone": "Contactar por WhatsApp: {{phone}}",
+    "visit": "Visita o tour",
+    "lunch": "Almuerzo",
+    "dinner": "Cena",
+    "transport": "Transporte",
+    "transportContact": "Contacto transp."
+  },
+  "guides": {
+    "title": "Guías asignados",
+    "subtitle": "Titular y back-ups del tour"
+  }
+}

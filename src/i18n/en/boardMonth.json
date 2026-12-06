@@ -1,0 +1,13 @@
+{
+  "prevMonth": "Previous month",
+  "nextMonth": "Next month",
+  "days": {
+    "mon": "M",
+    "tue": "T",
+    "wed": "W",
+    "thu": "T",
+    "fri": "F",
+    "sat": "S",
+    "sun": "S"
+  }
+}
