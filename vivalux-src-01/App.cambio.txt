@@ -1,0 +1,12 @@
+Cambio en app/App.tsx (archivo ya lleno, lo aplicas tú):
+
+- import { AuthProvider } from "../features/auth";
++ import AppProviders from "./providers";
+
+- <AuthProvider>
++ <AppProviders>
+    <ProtectedRoute>
+      <DashboardLayout />
+    </ProtectedRoute>
+- </AuthProvider>
++ </AppProviders>

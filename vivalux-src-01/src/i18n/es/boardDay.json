@@ -1,0 +1,9 @@
+{
+  "today": "Hoy, {{date}}",
+  "empty": "Sin tours programados",
+  "card": {
+    "noOperator": "Sin operador",
+    "flagAlt": "Bandera de España",
+    "pax": "pax: {{pax}}"
+  }
+}

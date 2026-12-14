@@ -1,0 +1,65 @@
+{
+  "page": {
+    "title": "My availability",
+    "subtitle": "Let us know when you can take on tours.",
+    "infoTooltip": "Tell the coordination team your preferred working days and block the days you're unavailable because of holidays, rest or personal commitments.",
+    "noGuide": "We couldn't find a guide profile linked to your account, so you can't submit availability yet."
+  },
+  "actions": {
+    "add": "Add availability",
+    "block": "Block dates",
+    "note": "Add note"
+  },
+  "status": {
+    "available": "Available",
+    "blocked": "Blocked",
+    "unmarked": "Not set",
+    "availableAM": "Avail. AM",
+    "availablePM": "Avail. PM"
+  },
+  "stats": {
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "editHint": "Use the buttons above to edit",
+    "editTooltip": "To add or block dates, click the buttons above: 'Add availability' or 'Block dates'."
+  },
+  "calendar": {
+    "prevMonth": "Previous month",
+    "nextMonth": "Next month"
+  },
+  "how": {
+    "title": "How does it work?",
+    "step1": "Click \"Add availability\" to change a day's status.",
+    "step2": "Add availability or block dates.",
+    "step3": "Save your changes."
+  },
+  "picker": {
+    "back": "Back",
+    "titleAdd": "Add availability",
+    "titleBlock": "Block availability",
+    "hintAvailable": "Tap the days you can work. You can pick several separate days.",
+    "hintBlocked": "Tap the days you want to block (holidays, etc.). You can pick several separate days.",
+    "shiftLabel": "Select shift:",
+    "shiftAM": "Morning (AM)",
+    "shiftPM": "Afternoon (PM)",
+    "shiftFull": "Full day",
+    "shiftNote": "The selected shift will apply to all the days you mark.",
+    "confirm": "Confirm ({{total}})",
+    "titleNote": "Add note",
+    "hintNote": "Tap a day to write a note",
+    "confirmNotes": "Confirm notes ({{total}})",
+    "saveError": "Could not save. Please try again."
+  },
+  "noteModal": {
+    "label": "Your note",
+    "placeholder": "E.g. Blocked because I have a family event",
+    "save": "Save",
+    "delete": "Delete note",
+    "close": "Close"
+  },
+  "notes": {
+    "title": "Notes",
+    "empty": "You have no notes this month",
+    "hasNote": "Day with a note"
+  }
+}

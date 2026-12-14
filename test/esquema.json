@@ -1,0 +1,790 @@
+{
+ "tablas": [
+  {
+   "nombre": "_bak_assignments_oct26",
+   "insertSeguro": false
+  },
+  {
+   "nombre": "_bak_tours_oct26",
+   "insertSeguro": false
+  },
+  {
+   "nombre": "admin_voucher_counters",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "admin_voucher_issuers",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "admin_vouchers",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "assistant_conversations",
+   "insertSeguro": false
+  },
+  {
+   "nombre": "assistant_messages",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "billing_extras",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "commission_payments",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "directory_aliases",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "directory_not_duplicates",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "guide_availability",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "guide_day_notes",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "guide_vacations",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "guides",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "notifications",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "operator_rates",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "profiles",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "providers",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "support_tickets",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_alerts",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_assignments",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_assignments_dup_backup_20261026",
+   "insertSeguro": false
+  },
+  {
+   "nombre": "tour_briefings",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_chat_messages",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_guide_billing",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_guide_comments",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_leaders",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_operators",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tour_radios",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tours",
+   "insertSeguro": true
+  },
+  {
+   "nombre": "tours_backup_20261024",
+   "insertSeguro": false
+  },
+  {
+   "nombre": "tours_backup_oct",
+   "insertSeguro": false
+  },
+  {
+   "nombre": "vouchers",
+   "insertSeguro": true
+  }
+ ],
+ "funciones": [
+  {
+   "nombre": "add_tour_attachment",
+   "args": [
+    {
+     "name": "p_guide_id",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_kind",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_url",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_add_leader",
+   "args": [
+    {
+     "name": "p_name",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_operator_id",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_phone",
+     "opcional": true,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_add_operator",
+   "args": [
+    {
+     "name": "p_name",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_provider_id",
+     "opcional": true,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_add_provider",
+   "args": [
+    {
+     "name": "p_name",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_confirm_assignment",
+   "args": [
+    {
+     "name": "p_assignment_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_delete_directory_item",
+   "args": [
+    {
+     "name": "p_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_kind",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_directory_item_usage",
+   "args": [
+    {
+     "name": "p_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_kind",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_get_directory",
+   "args": []
+  },
+  {
+   "nombre": "admin_get_not_duplicates",
+   "args": []
+  },
+  {
+   "nombre": "admin_get_operator_attachment_rules",
+   "args": [
+    {
+     "name": "p_provider_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_get_operator_rates",
+   "args": [
+    {
+     "name": "p_provider_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_mark_not_duplicate",
+   "args": [
+    {
+     "name": "p_a",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_b",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_kind",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_merge_operators",
+   "args": [
+    {
+     "name": "p_keep",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_remove",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_merge_tour_leaders",
+   "args": [
+    {
+     "name": "p_keep",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_remove",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_rename_directory_item",
+   "args": [
+    {
+     "name": "p_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_kind",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_name",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_set_guide_billing",
+   "args": [
+    {
+     "name": "p_guide_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_rate_city",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_rate_invoiced",
+     "opcional": true,
+     "tipo": "boolean"
+    },
+    {
+     "name": "p_rate_product",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_rate_tour_type",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_scope",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_set_leader_phone",
+   "args": [
+    {
+     "name": "p_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_phone",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_set_operator_attachment_rules",
+   "args": [
+    {
+     "name": "p_rules",
+     "opcional": false,
+     "tipo": "Json"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_set_operator_rates",
+   "args": [
+    {
+     "name": "p_rates",
+     "opcional": false,
+     "tipo": "Json"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_set_provider_color",
+   "args": [
+    {
+     "name": "p_agenda",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_color",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_gradient",
+     "opcional": true,
+     "tipo": "string[]"
+    },
+    {
+     "name": "p_provider_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "admin_set_tour_radios",
+   "args": [
+    {
+     "name": "p_items",
+     "opcional": false,
+     "tipo": "Json"
+    },
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "alert_guides_upcoming_tours",
+   "args": [
+    {
+     "name": "p_force",
+     "opcional": true,
+     "tipo": "boolean"
+    }
+   ]
+  },
+  {
+   "nombre": "alert_tours_without_guide",
+   "args": [
+    {
+     "name": "p_force",
+     "opcional": true,
+     "tipo": "boolean"
+    }
+   ]
+  },
+  {
+   "nombre": "apply_external_assignment_response",
+   "args": [
+    {
+     "name": "p_accept",
+     "opcional": false,
+     "tipo": "boolean"
+    },
+    {
+     "name": "p_assignment_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_method",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "check_email_registered",
+   "args": [
+    {
+     "name": "p_email",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "complete_tour",
+   "args": [
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "create_support_ticket",
+   "args": [
+    {
+     "name": "p_category",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_chat_summary",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_description",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_kind",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_photos",
+     "opcional": true,
+     "tipo": "string[]"
+    },
+    {
+     "name": "p_priority",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_subject",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_tour_id",
+     "opcional": true,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "current_guide_id",
+   "args": []
+  },
+  {
+   "nombre": "get_official_cities",
+   "args": [
+    {
+     "name": "p_from",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "get_tour_guides",
+   "args": [
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "get_visible_guides",
+   "args": []
+  },
+  {
+   "nombre": "is_admin",
+   "args": []
+  },
+  {
+   "nombre": "is_tour_guide",
+   "args": [
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "next_admin_voucher_number",
+   "args": [
+    {
+     "name": "p_anio",
+     "opcional": false,
+     "tipo": "number"
+    }
+   ]
+  },
+  {
+   "nombre": "norm_name",
+   "args": [
+    {
+     "name": "p",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "notif_tour_data",
+   "args": [
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "notify_admins",
+   "args": [
+    {
+     "name": "p_data",
+     "opcional": false,
+     "tipo": "Json"
+    },
+    {
+     "name": "p_guide_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_type",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "open_support_tickets_count",
+   "args": []
+  },
+  {
+   "nombre": "remove_tour_attachment",
+   "args": [
+    {
+     "name": "p_guide_id",
+     "opcional": true,
+     "tipo": "string"
+    },
+    {
+     "name": "p_kind",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_url",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "resolve_directory_id",
+   "args": [
+    {
+     "name": "p_kind",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_name",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "respond_tour_assignment",
+   "args": [
+    {
+     "name": "p_accept",
+     "opcional": false,
+     "tipo": "boolean"
+    },
+    {
+     "name": "p_assignment_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "set_commission_status",
+   "args": [
+    {
+     "name": "p_guide_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_status",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "set_radio_commission_status",
+   "args": [
+    {
+     "name": "p_radio_id",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_status",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "set_tour_guide_comment",
+   "args": [
+    {
+     "name": "p_comment",
+     "opcional": false,
+     "tipo": "string"
+    },
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "tour_attachment_requirements",
+   "args": [
+    {
+     "name": "p_tour_id",
+     "opcional": false,
+     "tipo": "string"
+    }
+   ]
+  },
+  {
+   "nombre": "tours_needing_no_guide_alert",
+   "args": []
+  }
+ ]
+}

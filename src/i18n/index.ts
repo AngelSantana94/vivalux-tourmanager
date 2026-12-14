@@ -53,6 +53,10 @@ import esBoardDay from "./es/boardDay.json";
 import enBoardDay from "./en/boardDay.json";
 import nlBoardDay from "./nl/boardDay.json";
 
+import esSupport from "./es/support.json";
+import enSupport from "./en/support.json";
+import nlSupport from "./nl/support.json";
+
 // Idiomas que ofrece el selector. El nombre de cada uno se muestra SIEMPRE en
 // su propio idioma (no se traduce), como es habitual en los selectores.
 export const SUPPORTED_LANGUAGES = [
@@ -82,6 +86,7 @@ const resources = {
     eventBody: esEventBody,
     boardMonth: esBoardMonth,
     boardDay: esBoardDay,
+    support: esSupport,
   },
   en: {
     common: enCommon,
@@ -97,6 +102,7 @@ const resources = {
     eventBody: enEventBody,
     boardMonth: enBoardMonth,
     boardDay: enBoardDay,
+    support: enSupport,
   },
   nl: {
     common: nlCommon,
@@ -112,6 +118,7 @@ const resources = {
     eventBody: nlEventBody,
     boardMonth: nlBoardMonth,
     boardDay: nlBoardDay,
+    support: nlSupport,
   },
 };
 
@@ -143,6 +150,7 @@ void i18n
       "eventBody",
       "boardMonth",
       "boardDay",
+      "support",
     ],
     interpolation: { escapeValue: false }, // React ya escapa
     detection: {

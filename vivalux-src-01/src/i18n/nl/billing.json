@@ -1,0 +1,180 @@
+{
+  "header": {
+    "title": "Facturatie",
+    "overview": "Overzicht",
+    "yourBilling": "Jouw facturatie"
+  },
+  "monthSelector": {
+    "label": "Maand selecteren"
+  },
+  "loading": {
+    "loading": "Laden...",
+    "loadingData": "Gegevens laden..."
+  },
+  "errors": {
+    "loadBilling": "De facturatie kon niet worden geladen.",
+    "loadYourBilling": "Jouw facturatie kon niet worden geladen.",
+    "loadProfile": "Je profiel kon niet worden geladen.",
+    "guideProfileNotFound": "Je gidsprofiel is niet gevonden."
+  },
+  "kpis": {
+    "toursCompleted": "Uitgevoerde tours",
+    "invoiced": "Gefactureerd",
+    "guidePayments": "Betaling aan gidsen",
+    "providerShare": "Aandeel leveranciers",
+    "coordination": "Coördinatie",
+    "asLeadGuide": "als leadgids",
+    "yourMonthlyPayment": "Jouw betaling deze maand"
+  },
+  "provider": {
+    "title": "Per leverancier",
+    "name": "Leverancier",
+    "tours": "Tours",
+    "invoiced": "Gefactureerd",
+    "share": "Hun aandeel",
+    "noProvider": "Geen leverancier"
+  },
+  "tourDetail": {
+    "title": "Details per tour",
+    "addTourManually": "Tour handmatig toevoegen",
+    "manualTourDisabled": "Wordt gekoppeld aan de vouchermodule",
+    "date": "Datum",
+    "serviceId": "Service-ID",
+    "tour": "Tour",
+    "provider": "Leverancier",
+    "operator": "Operator",
+    "leadGuide": "Leadgids",
+    "totalTour": "Totaal tour",
+    "guidePayment": "Betaling gids",
+    "providerShare": "Aandeel leverancier",
+    "coordination": "Coördinatie",
+    "noGuide": "Geen gids",
+    "yourPayment": "Jouw betaling",
+    "monthlyTotal": "Maandtotaal"
+  },
+  "empty": {
+    "noTours": "Geen uitgevoerde tours deze maand"
+  },
+  "vouchers": {
+    "title": "Maak je voucher",
+    "adminTitle": "Admin-voucher",
+    "generated": "Voucher aangemaakt",
+
+    "tabs": {
+      "voucher": "Voucher",
+      "history": "Geschiedenis"
+    },
+
+    "history": {
+      "title": "Geschiedenis",
+      "monthLabel": "Maand van de geschiedenis",
+      "showAll": "Alles tonen",
+      "noneInMonth": "Er zijn geen vouchers in deze maand.",
+      "noneYet": "Er zijn nog geen vouchers.",
+      "loadError": "De geschiedenis kon niet worden geladen.",
+      "openError": "De voucher kon niet worden geopend.",
+      "deleteVoucher": "Voucher verwijderen"
+    },
+
+    "form": {
+      "companyOrRecipient": "Bedrijf of ontvanger",
+      "nif": "Fiscaal nummer (NIF)",
+      "address": "Adres",
+      "postalCodeCity": "Postcode en stad",
+      "tourGuide": "Tourgids",
+      "concept": "Omschrijving",
+      "amount": "Bedrag (€)",
+      "pax": "Pax",
+      "guideInCharge": "Verantwoordelijke gids",
+      "exampleConcept": "Bijv. Rondleiding in Brugge",
+      "addRadios": "Radio's toevoegen",
+      "radiosQuantity": "Aantal radio's",
+      "radiosUnitPrice": "Prijs per stuk",
+      "removeRadios": "Radio's verwijderen"
+    },
+
+    "exp": {
+      "title": "EXP",
+      "chooseTour": "Tour kiezen",
+      "writeManually": "Handmatig invullen",
+      "tourDay": "Dag van de tour",
+      "tour": "Tour",
+      "loadingTours": "Tours laden…",
+      "noToursThatDay": "Geen tours op die dag",
+      "selectTour": "Selecteer een tour",
+      "noOperator": "Geen operator",
+      "noName": "Geen naam",
+      "noId": "geen ID",
+      "cancelled": "Geannuleerd",
+      "expLabel": "EXP"
+    },
+
+    "sections": {
+      "to": "TO",
+      "description": "Omschrijving",
+      "localGuide": "Lokale gids",
+      "from": "FROM"
+    },
+
+    "to": {
+      "company": "Bedrijf",
+      "businessNameOptional": "Juridische naam (optioneel)",
+      "address": "Adres",
+      "city": "Stad",
+      "postalCode": "Postcode",
+      "type": "Type",
+      "number": "Nummer"
+    },
+
+    "description": {
+      "description": "Omschrijving",
+      "descriptionNumber": "Omschrijving {{number}}",
+      "amount": "Bedrag (€)",
+      "remove": "Omschrijving verwijderen",
+      "add": "Omschrijving toevoegen",
+      "total": "TOTAAL"
+    },
+
+    "localGuide": {
+      "label": "Lokale gids",
+      "number": "Lokale gids {{number}}",
+      "remove": "Lokale gids verwijderen",
+      "add": "Lokale gids toevoegen"
+    },
+
+    "from": {
+      "name": "Naam",
+      "btw": "BTW",
+      "email": "E-mail",
+      "phone": "Telefoon",
+      "city": "Stad",
+      "change": "Wijzigen",
+      "savedMessage": "Wordt bij je account opgeslagen zodra je de voucher aanmaakt en de volgende keer automatisch ingevuld."
+    },
+
+    "actions": {
+      "generate": "Aanmaken",
+      "generating": "Voucher aanmaken…",
+      "share": "Delen",
+      "download": "Downloaden",
+      "delete": "Verwijderen",
+      "clearWindow": "Venster leegmaken",
+      "addNew": "Nieuwe toevoegen",
+      "chooseFromList": "Kiezen uit de lijst",
+      "selectOption": "Selecteer een optie"
+    },
+
+    "messages": {
+      "generationError": "Aanmaken is mislukt. Probeer het opnieuw.",
+      "deleteError": "De voucher kon niet worden verwijderd.",
+      "deleteConfirmation": "Hiermee wordt de voucher definitief verwijderd. Doorgaan?",
+      "linkCopied": "Link gekopieerd naar het klembord",
+      "paymentVoucherTitle": "Betalingsvoucher",
+      "paymentVoucherText": "Bijgevoegd vind je het betalingsbewijs.",
+      "voucherTitle": "Voucher",
+      "voucherText": "Bijgevoegd vind je de voucher.",
+      "adminOnly": "Dit onderdeel is alleen voor beheerders.",
+      "toursLoadError": "De tours van die dag konden niet worden geladen."
+    }
+  }
+}

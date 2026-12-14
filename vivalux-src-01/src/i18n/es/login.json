@@ -1,0 +1,135 @@
+{
+  "header": {
+    "help": "¿Necesitas ayuda?"
+  },
+  "hero": {
+    "line1": "Tu ruta,",
+    "line2": "tu equipo,",
+    "line3": "en un solo lugar.",
+    "text": "Accede a la plataforma de gestión de tours de Vivalux y ten toda la información de tus grupos, itinerarios y experiencias, siempre contigo.",
+    "motto": "Juntos creamos experiencias inolvidables"
+  },
+  "features": {
+    "manage": {
+      "title": "Gestiona tus tours",
+      "text": "Itinerarios, horarios y participantes."
+    },
+    "group": {
+      "title": "Accede a tu grupo",
+      "text": "Detalles, notas y cambios en tiempo real."
+    },
+    "pocket": {
+      "title": "Todo en tu bolsillo",
+      "text": "Desde cualquier dispositivo."
+    }
+  },
+  "tabs": {
+    "login": "Iniciar sesión",
+    "signup": "Crear cuenta"
+  },
+  "loginForm": {
+    "title": "Bienvenido de nuevo",
+    "subtitle": "Inicia sesión en tu cuenta de Tour Manager de Vivalux.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "remember": "Recordarme",
+    "forgot": "¿Olvidaste tu contraseña?",
+    "submit": "Iniciar sesión"
+  },
+  "signupForm": {
+    "title": "Únete al equipo",
+    "subtitle": "Crea tu cuenta de guía de Tour Manager de Vivalux.",
+    "name": "Nombre completo",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "confirm": "Confirmar contraseña",
+    "submit": "Crear cuenta"
+  },
+  "password": {
+    "show": "Mostrar contraseña",
+    "hide": "Ocultar contraseña"
+  },
+  "errors": {
+    "missingLogin": "Introduce email y contraseña.",
+    "missingSignup": "Rellena todos los campos.",
+    "passwordMismatch": "Las contraseñas no coinciden.",
+    "passwordShort": "La contraseña debe tener al menos {{min}} caracteres."
+  },
+  "success": {
+    "signup": "Cuenta creada. Revisa tu correo y confirma tu cuenta para poder entrar."
+  },
+  "google": "Continuar con Google",
+  "restricted": "Solo para guías autorizados",
+  "footer": {
+    "tagline": "Bélgica, vivida con encanto."
+  },
+  "modal": {
+    "close": "Cerrar"
+  },
+  "validation": {
+    "invalidEmail": "Introduce un correo electrónico válido."
+  },
+  "notices": {
+    "linkExpired": "El enlace ha caducado o ya se ha utilizado. Solicita uno nuevo desde «¿Olvidaste tu contraseña?»."
+  },
+  "signupSent": {
+    "title": "Cuenta creada. Te hemos enviado un correo de confirmación a:",
+    "hint": "¿Es correcto? Si no lo ves en unos minutos, revisa la carpeta de spam. Si te equivocaste al escribirlo, vuelve a crear la cuenta con el correo correcto."
+  },
+  "support": {
+    "title": "¿Necesitas ayuda?",
+    "subtitle": "Cuéntanos qué te pasa y te responderemos lo antes posible.",
+    "name": "Nombre completo",
+    "email": "Correo electrónico",
+    "phone": "Teléfono (opcional)",
+    "message": "Describe tu problema",
+    "messagePlaceholder": "Explícanos qué ocurre, en qué pantalla y qué estabas haciendo...",
+    "attachments": "Capturas de pantalla o fotos",
+    "addFile": "Añadir imagen",
+    "removeFile": "Quitar imagen",
+    "maxFiles": "Máximo {{max}} imágenes.",
+    "submit": "Enviar",
+    "errors": {
+      "missing": "Rellena tu nombre, correo y la descripción del problema.",
+      "fileType": "Solo se permiten imágenes.",
+      "tooBig": "Las imágenes pesan demasiado. Quita alguna e inténtalo de nuevo.",
+      "send": "No se pudo enviar el mensaje. Inténtalo de nuevo en unos minutos."
+    },
+    "success": {
+      "title": "Mensaje enviado",
+      "text": "Hemos recibido tu consulta. Te responderemos a:"
+    }
+  },
+  "forgot": {
+    "title": "Recupera tu contraseña",
+    "subtitle": "Introduce tu correo y te enviaremos un enlace para crear una nueva contraseña.",
+    "email": "Correo electrónico",
+    "submit": "Enviar enlace",
+    "back": "Volver a iniciar sesión",
+    "errors": {
+      "missingEmail": "Introduce tu correo electrónico.",
+      "notFound": "No hay ninguna cuenta registrada con este correo electrónico.",
+      "rateLimit": "Has pedido demasiados enlaces. Espera un minuto e inténtalo de nuevo.",
+      "generic": "No se pudo enviar el correo. Inténtalo de nuevo en unos minutos."
+    },
+    "success": {
+      "title": "Revisa tu correo",
+      "text": "Hemos enviado un enlace para cambiar tu contraseña a:",
+      "hint": "¿No es tu correo? Pulsa «Usar otro correo» y corrígelo. Si no lo ves en unos minutos, revisa la carpeta de spam.",
+      "other": "Usar otro correo"
+    }
+  },
+  "reset": {
+    "title": "Crea tu nueva contraseña",
+    "subtitle": "Elige una contraseña nueva para tu cuenta.",
+    "password": "Nueva contraseña",
+    "confirm": "Confirmar nueva contraseña",
+    "submit": "Guardar contraseña",
+    "errors": {
+      "missing": "Rellena los dos campos.",
+      "same": "La nueva contraseña debe ser distinta de la anterior.",
+      "weak": "Esa contraseña es demasiado débil. Elige una más segura.",
+      "generic": "No se pudo cambiar la contraseña. Solicita un enlace nuevo e inténtalo de nuevo."
+    }
+  }
+}

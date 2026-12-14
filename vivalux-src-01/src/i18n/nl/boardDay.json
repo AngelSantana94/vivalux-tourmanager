@@ -1,0 +1,9 @@
+{
+  "today": "Vandaag, {{date}}",
+  "empty": "Geen tours gepland",
+  "card": {
+    "noOperator": "Geen operator",
+    "flagAlt": "Vlag van Spanje",
+    "pax": "pax: {{pax}}"
+  }
+}

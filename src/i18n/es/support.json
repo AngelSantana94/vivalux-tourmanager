@@ -1,0 +1,135 @@
+{
+  "admin": {
+    "title": "Tickets",
+    "subtitle": "Incidencias y sugerencias de las guías",
+    "kpi": {
+      "open": "Abiertos",
+      "inProgress": "En curso",
+      "urgent": "Urgentes"
+    },
+    "statusFilter": {
+      "active": "Pendientes",
+      "open": "Abiertos",
+      "in_progress": "En curso",
+      "resolved": "Resueltos",
+      "closed": "Cerrados",
+      "all": "Todos"
+    },
+    "kindFilter": {
+      "all": "Todo",
+      "incident": "Incidencias",
+      "suggestion": "Sugerencias"
+    },
+    "loadError": "No se pudieron cargar los tickets: {{error}}",
+    "empty": "Nada por aquí.",
+    "guideFallback": "Guía",
+    "detail": {
+      "dialogLabel": "Ticket {{number}}",
+      "title": "Ticket #{{number}}",
+      "close": "Cerrar",
+      "noContact": "Sin contacto",
+      "whatsapp": "WhatsApp",
+      "tour": "Tour",
+      "previousChat": "Chat previo con el asistente",
+      "statusLabel": "Estado",
+      "priorityLabel": "Prioridad",
+      "replyLabel": "Respuesta para la guía",
+      "replyPlaceholder": "La guía la verá en «Mis tickets» y recibirá un aviso.",
+      "saved": "Guardado",
+      "save": "Guardar cambios"
+    }
+  },
+  "status": {
+    "open": "Abierto",
+    "in_progress": "En curso",
+    "resolved": "Resuelto",
+    "closed": "Cerrado"
+  },
+  "kind": {
+    "incident": "Incidencia",
+    "suggestion": "Sugerencia"
+  },
+  "category": {
+    "tour": "Tour",
+    "app": "App",
+    "pagos": "Pagos",
+    "cuenta": "Cuenta",
+    "otro": "Otro"
+  },
+  "priority": {
+    "normal": "Normal",
+    "urgent": "Urgente",
+    "urgentBadge": "URGENTE"
+  },
+  "errors": {
+    "bad_format": "Formato de imagen no válido. Usa JPG, PNG o WebP.",
+    "photo_failed": "No se pudo procesar la foto.",
+    "no_session": "Tu sesión ha caducado. Vuelve a entrar.",
+    "required": "Escribe un asunto y una descripción.",
+    "send": "No se pudo enviar. Inténtalo de nuevo."
+  },
+  "help": {
+    "fabTitle": "Ayuda (arrástrame si estorbo)",
+    "fabLabel": "Abrir ayuda",
+    "back": "Atrás",
+    "subtitle": "Ayuda · TourManager",
+    "close": "Cerrar",
+    "home": {
+      "greeting": "Hola, soy {{agent}}. ¿En qué te ayudo?",
+      "problemTitle": "Tengo un problema",
+      "problemDesc": "Una duda o algo que no funciona",
+      "suggestionTitle": "Quiero sugerir algo",
+      "suggestionDesc": "Una idea para mejorar la app",
+      "ticketsTitle": "Mis tickets",
+      "ticketsOpen_one": "{{count}} abierto",
+      "ticketsOpen_other": "{{count}} abiertos",
+      "ticketsDesc": "Lo que has enviado a coordinación"
+    },
+    "sent": {
+      "title": "Enviado a coordinación",
+      "bodyWithNumber": "Ticket #{{number}}. Te avisaremos aquí cuando respondan.",
+      "body": "Te avisaremos aquí cuando respondan.",
+      "viewTickets": "Ver mis tickets"
+    },
+    "escalate": {
+      "suggestionAsk": "¿Se la mando a coordinación?",
+      "incidentAsk": "Esto lo tiene que ver coordinación.",
+      "aiDownAsk": "Puedes enviar tu caso igualmente.",
+      "unresolvedAsk": "¿No se ha resuelto?",
+      "suggestionBtn": "Revisar y enviar sugerencia",
+      "incidentBtn": "Revisar y enviar a coordinación"
+    },
+    "chat": {
+      "thinking": "{{agent}} está escribiendo…",
+      "placeholder": "Escribe aquí…",
+      "send": "Enviar",
+      "greetingProblem": "Soy {{agent}}. Cuéntame qué te pasa y lo vemos juntas. Si no se arregla, lo pasamos a coordinación.",
+      "greetingSuggestion": "Soy {{agent}}. Cuéntame tu idea o lo que mejorarías de la app y se la hago llegar a coordinación.",
+      "aiDown": "Esta sección está en pruebas y tiene un número limitado de consultas, que de momento se han agotado. Vuelve a probar más tarde. Mientras tanto puedes enviar tu caso a coordinación desde aquí.",
+      "genericError": "No he podido responder. Inténtalo de nuevo."
+    },
+    "chips": {
+      "noConfirm": "No me deja confirmar un tour",
+      "voucher": "No encuentro dónde subir el voucher",
+      "email": "No sé con qué correo entrar"
+    },
+    "my": {
+      "empty": "Aún no has enviado ningún ticket.",
+      "coordReply": "Respuesta de coordinación"
+    },
+    "form": {
+      "subject": "Asunto",
+      "description": "Qué ha pasado",
+      "topic": "Tema",
+      "urgency": "Urgencia",
+      "urgentWithTour": "Urgente (tour en 24 h)",
+      "relatedTour": "Tour relacionado (opcional)",
+      "photos": "Fotos (opcional, máx. {{max}})",
+      "removePhoto": "Quitar foto",
+      "addPhoto": "Añadir",
+      "sendSuggestion": "Enviar sugerencia",
+      "sendIncident": "Enviar a coordinación",
+      "note": "Coordinación verá este texto, las fotos y un resumen de tu chat con {{agent}}."
+    }
+  }
+}

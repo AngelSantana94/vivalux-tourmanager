@@ -1,0 +1,65 @@
+{
+  "page": {
+    "title": "Mi disponibilidad",
+    "subtitle": "Indica cuándo puedes aceptar visitas.",
+    "infoTooltip": "Indica a la coordinación tus días de trabajo preferidos y bloquea aquellos en los que no estés disponible por vacaciones, descanso o compromisos personales.",
+    "noGuide": "No encontramos un perfil de guía vinculado a tu cuenta, así que no puedes enviar disponibilidad todavía."
+  },
+  "actions": {
+    "add": "Añadir disponibilidad",
+    "block": "Bloquear fechas",
+    "note": "Añadir nota"
+  },
+  "status": {
+    "available": "Disponible",
+    "blocked": "Bloqueado",
+    "unmarked": "Sin marcar",
+    "availableAM": "Disp AM",
+    "availablePM": "Disp PM"
+  },
+  "stats": {
+    "days_one": "{{count}} día",
+    "days_other": "{{count}} días",
+    "editHint": "Usa los botones superiores para editar",
+    "editTooltip": "Para añadir o bloquear fechas, haz clic en los botones superiores 'Añadir disponibilidad' o 'Bloquear fechas'."
+  },
+  "calendar": {
+    "prevMonth": "Mes anterior",
+    "nextMonth": "Mes siguiente"
+  },
+  "how": {
+    "title": "¿Cómo funciona?",
+    "step1": "Haz clic en añadir disponibilidad para editar su estado.",
+    "step2": "Añade disponibilidad o bloquea fechas.",
+    "step3": "Guarda los cambios."
+  },
+  "picker": {
+    "back": "Volver",
+    "titleAdd": "Añadir disponibilidad",
+    "titleBlock": "Bloquear disponibilidad",
+    "hintAvailable": "Toca los días que puedes trabajar. Puedes elegir varios días sueltos.",
+    "hintBlocked": "Toca los días que quieres bloquear (vacaciones, etc.). Puedes elegir varios días sueltos.",
+    "shiftLabel": "Selecciona turno:",
+    "shiftAM": "Mañana (AM)",
+    "shiftPM": "Tarde (PM)",
+    "shiftFull": "Día completo",
+    "shiftNote": "El turno seleccionado se aplicará a todos los días que marques.",
+    "confirm": "Confirmar ({{total}})",
+    "titleNote": "Añadir nota",
+    "hintNote": "Toca un día para escribir una nota",
+    "confirmNotes": "Confirmar notas ({{total}})",
+    "saveError": "No se pudo guardar. Inténtalo de nuevo."
+  },
+  "noteModal": {
+    "label": "Tu nota",
+    "placeholder": "Ej.: Bloqueado porque tengo un compromiso familiar",
+    "save": "Guardar",
+    "delete": "Borrar nota",
+    "close": "Cerrar"
+  },
+  "notes": {
+    "title": "Notas",
+    "empty": "No tienes notas este mes",
+    "hasNote": "Día con nota"
+  }
+}

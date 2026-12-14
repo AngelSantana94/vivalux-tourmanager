@@ -1,0 +1,295 @@
+{
+  "tsc": {
+    "ok": true,
+    "errores": 0
+  },
+  "build": {
+    "ok": true,
+    "segundos": 64.883,
+    "avisos": 2
+  },
+  "bundle": {
+    "totalKb": 2065.5,
+    "totalGzipKb": 586.4,
+    "chunks": [
+      {
+        "archivo": "index-B3lFqZzk.js",
+        "kb": 1432.4,
+        "gzipKb": 413.7
+      },
+      {
+        "archivo": "xlsx-CkFp8p6R.js",
+        "kb": 419.5,
+        "gzipKb": 139.7
+      },
+      {
+        "archivo": "index-ByPWKlBr.css",
+        "kb": 212.6,
+        "gzipKb": 32.6
+      },
+      {
+        "archivo": "sw.js",
+        "kb": 1,
+        "gzipKb": 0.4
+      }
+    ]
+  },
+  "rendimiento": {
+    "pasos": [
+      {
+        "paso": "Carga inicial (se recarga sola la página)",
+        "peticiones": {
+          "GET /rest/v1/profiles?select=*&id=eq.:id": 2,
+          "GET /rest/v1/guide_availability?select=guide_id,status,shift&date=eq.:fecha": 1,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id,:id,:id,:id,:id,:id,:id)": 3,
+          "POST /rest/v1/rpc/current_guide_id": 2,
+          "POST /rest/v1/rpc/is_admin": 2,
+          "POST /rest/v1/rpc/get_visible_guides": 2,
+          "GET /rest/v1/tours?select=*,tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name),provider:providers!tours_provider_id_fkey(id,name,color,color_bruselas,gradient,gradient_bruselas),tour_leader:tour_leaders!tours_tour_leader_id_fkey(id,name,phone)&order=date.asc,id.asc&offset=0&limit=1000": 1,
+          "GET /rest/v1/tour_assignments?select=id,tour_id,guide_id,slot,status,tours!inner(date)&status=in.(pending,accepted,rejected)&tours.date=gte.:fecha&order=assigned_at.desc,id.asc&offset=0&limit=1000": 1,
+          "POST /rest/v1/rpc/open_support_tickets_count": 1,
+          "GET /rest/v1/notifications?select=id,type,tour_id,guide_id,data,read,created_at&order=created_at.desc&limit=50": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id,:id,:id,:id,:id,:id,:id)": 3,
+          "GET /rest/v1/guides?select=id,name&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/tours?select=*,tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name),provider:providers!tours_provider_id_fkey(id,name,color,color_bruselas,gradient,gradient_bruselas),tour_leader:tour_leaders!tours_tour_leader_id_fkey(id,name,phone)&order=date.asc,id.asc&offset=1000&limit=1000": 1,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /storage/v1/object/public/avatars/:id/avatar?t=1791900900697": 1
+        },
+        "ms": 3348,
+        "total": 24
+      },
+      {
+        "paso": "Abre el calendario en vista DÍA",
+        "peticiones": {},
+        "ms": null,
+        "total": 0
+      },
+      {
+        "paso": "Cambia a vista SEMANA",
+        "peticiones": {},
+        "ms": null,
+        "total": 0
+      },
+      {
+        "paso": "Cambia a vista MES",
+        "peticiones": {},
+        "ms": null,
+        "total": 0
+      },
+      {
+        "paso": "Abre la ficha de un tour (apunta cuál y usa el mismo en los dos proyectos)",
+        "peticiones": {
+          "GET /rest/v1/guide_availability?select=guide_id,status,shift&date=eq.:fecha": 2,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/guides?select=id,name&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/tour_briefings?select=id,path,file_name,uploaded_at&tour_id=eq.:id&order=uploaded_at.asc": 1,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id)": 1,
+          "POST /rest/v1/rpc/tour_attachment_requirements": 1,
+          "GET /rest/v1/tours?select=pax_photo_url,voucher_photo_url,completed_at&id=eq.:id": 2,
+          "POST /rest/v1/rpc/current_guide_id": 2,
+          "POST /rest/v1/rpc/is_admin": 2,
+          "GET /rest/v1/tour_radios?select=guide_id,quantity,guides(name)&tour_id=eq.:id&order=created_at.asc": 1,
+          "GET /rest/v1/tour_guide_comments?select=guide_id,comment,updated_at,guides(name)&tour_id=eq.:id&order=created_at.asc": 1,
+          "GET /rest/v1/tour_assignments?select=id,invite_sent_at&tour_id=eq.:id&invite_sent_at=not.is.null": 1,
+          "GET /rest/v1/guides?select=id,name,phone,email,radio_quantity,city,languages&order=name.asc": 1,
+          "GET /rest/v1/providers?select=id,name&order=name.asc": 1,
+          "GET /rest/v1/tour_operators?select=id,name&order=name.asc": 1,
+          "GET /rest/v1/tour_leaders?select=id,name,phone&order=name.asc": 1,
+          "GET /rest/v1/tours?select=tour_leader_id,tour_operator_id&tour_leader_id=not.is.null&tour_operator_id=not.is.null": 1,
+          "GET /rest/v1/tours?select=id,period,status,guide_lead_id,backup_1_id,backup_2_id,backup_3_id&date=eq.:fecha&period=in.(AM,PM,FULLDAY)&id=neq.:id": 1,
+          "GET /rest/v1/operator_rates?select=operator_id,product,invoiced,price,guide_pay,operator:tour_operators(name),city,tour_type": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id)": 1,
+          "POST /rest/v1/rpc/get_tour_guides": 1,
+          "GET /rest/v1/tours?select=id,date,period,service_id,tour_type,city,notes,visita_o_tour,to_invoice,status,completed_at,guide_lead_id,backup_1_id,backup_2_id,backup_3_id,guide_lead:guides!tours_guide_lead_id_fkey(id,name),provider:providers!tours_provider_id_fkey(id,name),tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name)&date=eq.:fecha&order=id.asc": 1
+        },
+        "ms": 2450,
+        "total": 29
+      },
+      {
+        "paso": "Abre Guías y el perfil de un guía (el mismo en los dos)",
+        "peticiones": {
+          "GET /rest/v1/guides?select=*&order=sort_order.asc.nullslast,created_at.asc": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url,role&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /storage/v1/object/public/avatars/:id/avatar?t=1791900900697": 1,
+          "GET /storage/v1/object/public/avatars/:id/avatar?t=1795711892140": 1,
+          "GET /storage/v1/object/public/avatars/:id/avatar.jpeg": 1,
+          "GET /storage/v1/object/public/avatars/:id/avatar?t=1794005789118": 1,
+          "GET /rest/v1/guides?select=*&id=eq.:id": 1,
+          "GET /rest/v1/guide_availability?select=date,status,shift&guide_id=eq.:id&date=gte.:fecha&date=lte.:fecha": 1,
+          "GET /rest/v1/tours?select=id,date,period,status,tour_type,pax,provider_id,guide_lead_id,backup_1_id,backup_2_id,backup_3_id,tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name)&or=(guide_lead_id.eq.:id,backup_1_id.eq.:id,backup_2_id.eq.:id,backup_3_id.eq.:id)&date=gte.:fecha&date=lte.:fecha&order=date.asc,id.asc": 1,
+          "GET /rest/v1/guide_day_notes?select=date,note&guide_id=eq.:id&date=gte.:fecha&date=lte.:fecha": 1,
+          "GET /rest/v1/tours?select=id,date,status,guide_lead_id,backup_1_id,backup_2_id,backup_3_id,provider:providers!tours_provider_id_fkey(id,name),tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name)&date=gte.:fecha&date=lt.:fecha&or=(date.lt.:fecha,completed_at.not.is.null)&order=date.asc,id.asc&offset=0&limit=1000": 1,
+          "GET /rest/v1/profiles?select=role,avatar_url&id=eq.:id": 1
+        },
+        "ms": 2204,
+        "total": 12
+      },
+      {
+        "paso": "Abre Métricas",
+        "peticiones": {
+          "POST /rest/v1/rpc/is_admin": 1,
+          "POST /rest/v1/rpc/current_guide_id": 1,
+          "GET /rest/v1/tours?select=id,date,status,guide_lead_id,backup_1_id,backup_2_id,backup_3_id,provider:providers!tours_provider_id_fkey(id,name),tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name)&date=gte.:fecha&date=lt.:fecha&or=(date.lt.:fecha,completed_at.not.is.null)&order=date.asc,id.asc&offset=0&limit=1000": 1,
+          "HEAD /rest/v1/providers?select=id": 1,
+          "HEAD /rest/v1/tour_operators?select=id": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url&is_active=eq.true": 1,
+          "GET /rest/v1/guides?select=*": 1,
+          "GET /storage/v1/object/public/avatars/:id/avatar?t=1791900900697": 1,
+          "GET /storage/v1/object/public/avatars/:id/avatar?t=1795711892140": 1
+        },
+        "ms": 797,
+        "total": 9
+      },
+      {
+        "paso": "Abre Directorio",
+        "peticiones": {
+          "POST /rest/v1/rpc/is_admin": 1,
+          "POST /rest/v1/rpc/admin_get_directory": 1,
+          "POST /rest/v1/rpc/admin_get_not_duplicates": 1,
+          "GET /rest/v1/providers?select=id,color,color_bruselas,gradient,gradient_bruselas": 1
+        },
+        "ms": 359,
+        "total": 4
+      },
+      {
+        "paso": "Abre Facturación",
+        "peticiones": {
+          "GET /rest/v1/operator_rates?select=operator_id,product,invoiced,price,guide_pay,operator:tour_operators(name),city,tour_type": 1,
+          "POST /rest/v1/rpc/is_admin": 1,
+          "POST /rest/v1/rpc/current_guide_id": 1,
+          "GET /rest/v1/tours?select=id,date,period,service_id,tour_type,city,notes,visita_o_tour,to_invoice,status,completed_at,guide_lead_id,backup_1_id,backup_2_id,backup_3_id,guide_lead:guides!tours_guide_lead_id_fkey(id,name),provider:providers!tours_provider_id_fkey(id,name),tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name)&date=gte.:fecha&date=lte.:fecha&or=(date.lt.:fecha,completed_at.not.is.null)&order=date.asc,id.asc&offset=0&limit=1000": 1,
+          "GET /rest/v1/guides?select=id,name&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/tour_guide_billing?select=tour_id,guide_id,scope,rate_product,rate_city,rate_tour_type,rate_invoiced&tour_id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/commission_payments?select=tour_id,guide_id&status=eq.paid&tour_id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/tour_radios?select=id,quantity,payment,tour_id,guide_id,guide:guides!tour_radios_guide_id_fkey(name),tour:tours!tour_radios_tour_id_fkey!inner(date,status,completed_at)&tour.date=gte.:fecha&tour.date=lte.:fecha&order=id.asc&offset=0&limit=1000": 1
+        },
+        "ms": 919,
+        "total": 8
+      }
+    ],
+    "consola": [
+      {
+        "tipo": "HTTP 429",
+        "texto": "lh3.googleusercontent.com/a/ACg8ocIW1zUT_wnReitE_eHT9eQz0IcDZ0ag6QC5MQxQlyG-IeCPm-dUvQ=s96-c"
+      },
+      {
+        "tipo": "HTTP 429",
+        "texto": "lh3.googleusercontent.com/a/ACg8ocIgimhBm0M6ERpEBwhSYSbzcwh5yCuQErTiC-k2xmN_aPiPs99N=s96-c"
+      },
+      {
+        "tipo": "warning",
+        "texto": "net::ERR_ABORTED /rest/v1/providers?select=id"
+      },
+      {
+        "tipo": "warning",
+        "texto": "net::ERR_ABORTED /rest/v1/tour_operators?select=id"
+      },
+      {
+        "tipo": "HTTP 429",
+        "texto": "lh3.googleusercontent.com/a/ACg8ocIgimhBm0M6ERpEBwhSYSbzcwh5yCuQErTiC-k2xmN_aPiPs99N=s96-c"
+      }
+    ]
+  },
+  "desarrollo": {
+    "pasos": [
+      {
+        "paso": "Carga inicial (se recarga sola la página)",
+        "peticiones": {
+          "GET /rest/v1/profiles?select=*&id=eq.:id": 2,
+          "GET /rest/v1/guide_availability?select=guide_id,status,shift&date=eq.:fecha": 2,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id,:id,:id,:id,:id,:id,:id)": 6,
+          "POST /rest/v1/rpc/current_guide_id": 4,
+          "POST /rest/v1/rpc/is_admin": 4,
+          "POST /rest/v1/rpc/get_visible_guides": 4,
+          "GET /rest/v1/tours?select=*,tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name),provider:providers!tours_provider_id_fkey(id,name,color,color_bruselas,gradient,gradient_bruselas),tour_leader:tour_leaders!tours_tour_leader_id_fkey(id,name,phone)&order=date.asc,id.asc&offset=0&limit=1000": 2,
+          "GET /rest/v1/tour_assignments?select=id,tour_id,guide_id,slot,status,tours!inner(date)&status=in.(pending,accepted,rejected)&tours.date=gte.:fecha&order=assigned_at.desc,id.asc&offset=0&limit=1000": 2,
+          "POST /rest/v1/rpc/open_support_tickets_count": 2,
+          "GET /rest/v1/notifications?select=id,type,tour_id,guide_id,data,read,created_at&order=created_at.desc&limit=50": 1,
+          "GET /rest/v1/guides?select=id,name&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 2,
+          "GET /rest/v1/tours?select=*,tour_operator:tour_operators!tours_tour_operator_id_fkey(id,name),provider:providers!tours_provider_id_fkey(id,name,color,color_bruselas,gradient,gradient_bruselas),tour_leader:tour_leaders!tours_tour_leader_id_fkey(id,name,phone)&order=date.asc,id.asc&offset=1000&limit=1000": 2,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id,:id,:id,:id,:id,:id,:id)": 3,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /storage/v1/object/public/avatars/:id/avatar?t=1791900900697": 1
+        },
+        "ms": 6136,
+        "total": 39
+      },
+      {
+        "paso": "Abre el calendario en vista DÍA",
+        "peticiones": {},
+        "ms": null,
+        "total": 0
+      },
+      {
+        "paso": "Cambia a vista SEMANA",
+        "peticiones": {},
+        "ms": null,
+        "total": 0
+      },
+      {
+        "paso": "Cambia a vista MES",
+        "peticiones": {},
+        "ms": null,
+        "total": 0
+      },
+      {
+        "paso": "Abre la ficha de un tour (apunta cuál y usa el mismo en los dos proyectos)",
+        "peticiones": {
+          "GET /rest/v1/guide_availability?select=guide_id,status,shift&date=eq.:fecha": 3,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id,:id,:id,:id,:id,:id,:id)": 2,
+          "GET /rest/v1/guides?select=id,name&id=in.(:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id,:id)": 2,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id,:id,:id,:id,:id,:id,:id)": 1,
+          "GET /rest/v1/tour_briefings?select=id,path,file_name,uploaded_at&tour_id=eq.:id&order=uploaded_at.asc": 2,
+          "GET /rest/v1/guides?select=id,user_id&id=in.(:id)": 2,
+          "POST /rest/v1/rpc/tour_attachment_requirements": 2,
+          "GET /rest/v1/tours?select=pax_photo_url,voucher_photo_url,completed_at&id=eq.:id": 4,
+          "POST /rest/v1/rpc/current_guide_id": 4,
+          "POST /rest/v1/rpc/is_admin": 4,
+          "GET /rest/v1/tour_radios?select=guide_id,quantity,guides(name)&tour_id=eq.:id&order=created_at.asc": 2,
+          "GET /rest/v1/tour_guide_comments?select=guide_id,comment,updated_at,guides(name)&tour_id=eq.:id&order=created_at.asc": 2,
+          "GET /rest/v1/tour_assignments?select=id,invite_sent_at&tour_id=eq.:id&invite_sent_at=not.is.null": 1,
+          "GET /rest/v1/guides?select=id,name,phone,email,radio_quantity,city,languages&order=name.asc": 1,
+          "GET /rest/v1/providers?select=id,name&order=name.asc": 1,
+          "GET /rest/v1/tour_operators?select=id,name&order=name.asc": 1,
+          "GET /rest/v1/tour_leaders?select=id,name,phone&order=name.asc": 1,
+          "GET /rest/v1/tours?select=tour_leader_id,tour_operator_id&tour_leader_id=not.is.null&tour_operator_id=not.is.null": 1,
+          "GET /rest/v1/tours?select=id,period,status,guide_lead_id,backup_1_id,backup_2_id,backup_3_id&date=eq.:fecha&period=in.(AM,PM,FULLDAY)&id=neq.:id": 1,
+          "GET /rest/v1/operator_rates?select=operator_id,product,invoiced,price,guide_pay,operator:tour_operators(name),city,tour_type": 1,
+          "GET /rest/v1/profiles?select=id,avatar_url&id=in.(:id)": 1,
+          "POST /rest/v1/rpc/get_tour_guides": 2
+        },
+        "ms": 2751,
+        "total": 41
+      }
+    ],
+    "consola": [
+      {
+        "tipo": "HTTP 429",
+        "texto": "lh3.googleusercontent.com/a/ACg8ocKLSUdf4usPjKUuoulJS7ogvSlmlECeu04Ym0LMeMQ4HjCVl_4N=s96-c"
+      },
+      {
+        "tipo": "HTTP 429",
+        "texto": "lh3.googleusercontent.com/a/ACg8ocLqYbHrsMQNSroYU3Jvcy6mhpIMGx8JoJ2ez5q_oNwmzvAGAw=s96-c"
+      },
+      {
+        "tipo": "HTTP 429",
+        "texto": "lh3.googleusercontent.com/a/ACg8ocLqYbHrsMQNSroYU3Jvcy6mhpIMGx8JoJ2ez5q_oNwmzvAGAw=s96-c"
+      },
+      {
+        "tipo": "HTTP 429",
+        "texto": "lh3.googleusercontent.com/a/ACg8ocKLSUdf4usPjKUuoulJS7ogvSlmlECeu04Ym0LMeMQ4HjCVl_4N=s96-c"
+      },
+      {
+        "tipo": "HTTP 429",
+        "texto": "lh3.googleusercontent.com/a/ACg8ocJmIuqLCiEloCpfz9Tszsj2TaOoacKWlHc5dEpv6F0-mXKniNPA=s96-c"
+      }
+    ]
+  },
+  "erroresConsola": 8,
+  "ok": false
+}

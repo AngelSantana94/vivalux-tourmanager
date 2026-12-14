@@ -1,0 +1,36 @@
+{
+  "errors": {
+    "notImage": "The selected file is not an image.",
+    "imageTooLarge": "The image must not exceed 5 MB.",
+    "avatarUpdate": "Error updating avatar:",
+    "requiredFields": "Fill in all fields.",
+    "passwordMismatch": "Passwords do not match.",
+    "passwordMinLength": "At least {{min}} characters required."
+  },
+  "avatarAlt": "Avatar",
+  "user": "User",
+  "admin": "Admin",
+  "theme": {
+    "title": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "Auto"
+  },
+  "actions": {
+    "editProfile": "Edit profile",
+    "changePassword": "Change password",
+    "signOut": "Sign out"
+  },
+  "edit": {
+    "title": "My Profile",
+    "name": "Name",
+    "save": "Save changes"
+  },
+  "password": {
+    "title": "Security",
+    "subtitle": "Update your login password",
+    "new": "New password",
+    "confirm": "Confirm password",
+    "update": "Update password"
+  }
+}

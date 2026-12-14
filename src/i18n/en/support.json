@@ -1,0 +1,135 @@
+{
+  "admin": {
+    "title": "Tickets",
+    "subtitle": "Incidents and suggestions from the guides",
+    "kpi": {
+      "open": "Open",
+      "inProgress": "In progress",
+      "urgent": "Urgent"
+    },
+    "statusFilter": {
+      "active": "Pending",
+      "open": "Open",
+      "in_progress": "In progress",
+      "resolved": "Resolved",
+      "closed": "Closed",
+      "all": "All"
+    },
+    "kindFilter": {
+      "all": "All",
+      "incident": "Incidents",
+      "suggestion": "Suggestions"
+    },
+    "loadError": "Could not load the tickets: {{error}}",
+    "empty": "Nothing here.",
+    "guideFallback": "Guide",
+    "detail": {
+      "dialogLabel": "Ticket {{number}}",
+      "title": "Ticket #{{number}}",
+      "close": "Close",
+      "noContact": "No contact details",
+      "whatsapp": "WhatsApp",
+      "tour": "Tour",
+      "previousChat": "Previous chat with the assistant",
+      "statusLabel": "Status",
+      "priorityLabel": "Priority",
+      "replyLabel": "Reply to the guide",
+      "replyPlaceholder": "The guide will see it in “My tickets” and get a notification.",
+      "saved": "Saved",
+      "save": "Save changes"
+    }
+  },
+  "status": {
+    "open": "Open",
+    "in_progress": "In progress",
+    "resolved": "Resolved",
+    "closed": "Closed"
+  },
+  "kind": {
+    "incident": "Incident",
+    "suggestion": "Suggestion"
+  },
+  "category": {
+    "tour": "Tour",
+    "app": "App",
+    "pagos": "Payments",
+    "cuenta": "Account",
+    "otro": "Other"
+  },
+  "priority": {
+    "normal": "Normal",
+    "urgent": "Urgent",
+    "urgentBadge": "URGENT"
+  },
+  "errors": {
+    "bad_format": "Invalid image format. Use JPG, PNG or WebP.",
+    "photo_failed": "The photo could not be processed.",
+    "no_session": "Your session has expired. Please sign in again.",
+    "required": "Enter a subject and a description.",
+    "send": "Could not send. Please try again."
+  },
+  "help": {
+    "fabTitle": "Help (drag me if I'm in the way)",
+    "fabLabel": "Open help",
+    "back": "Back",
+    "subtitle": "Help · TourManager",
+    "close": "Close",
+    "home": {
+      "greeting": "Hi, I'm {{agent}}. How can I help?",
+      "problemTitle": "I have a problem",
+      "problemDesc": "A question or something that isn't working",
+      "suggestionTitle": "I want to suggest something",
+      "suggestionDesc": "An idea to improve the app",
+      "ticketsTitle": "My tickets",
+      "ticketsOpen_one": "{{count}} open",
+      "ticketsOpen_other": "{{count}} open",
+      "ticketsDesc": "What you've sent to coordination"
+    },
+    "sent": {
+      "title": "Sent to coordination",
+      "bodyWithNumber": "Ticket #{{number}}. We'll let you know here when they reply.",
+      "body": "We'll let you know here when they reply.",
+      "viewTickets": "View my tickets"
+    },
+    "escalate": {
+      "suggestionAsk": "Shall I send it to coordination?",
+      "incidentAsk": "Coordination needs to see this.",
+      "aiDownAsk": "You can still send your case.",
+      "unresolvedAsk": "Not resolved?",
+      "suggestionBtn": "Review and send suggestion",
+      "incidentBtn": "Review and send to coordination"
+    },
+    "chat": {
+      "thinking": "{{agent}} is typing…",
+      "placeholder": "Type here…",
+      "send": "Send",
+      "greetingProblem": "I'm {{agent}}. Tell me what's going on and we'll work it out together. If it can't be fixed, we'll pass it on to coordination.",
+      "greetingSuggestion": "I'm {{agent}}. Tell me your idea or what you'd improve about the app and I'll pass it on to coordination.",
+      "aiDown": "This section is in testing and has a limited number of queries, which have run out for now. Please try again later. In the meantime you can send your case to coordination from here.",
+      "genericError": "I couldn't answer. Please try again."
+    },
+    "chips": {
+      "noConfirm": "It won't let me confirm a tour",
+      "voucher": "I can't find where to upload the voucher",
+      "email": "I don't know which email to sign in with"
+    },
+    "my": {
+      "empty": "You haven't sent any tickets yet.",
+      "coordReply": "Coordination's reply"
+    },
+    "form": {
+      "subject": "Subject",
+      "description": "What happened",
+      "topic": "Topic",
+      "urgency": "Urgency",
+      "urgentWithTour": "Urgent (tour within 24 h)",
+      "relatedTour": "Related tour (optional)",
+      "photos": "Photos (optional, max. {{max}})",
+      "removePhoto": "Remove photo",
+      "addPhoto": "Add",
+      "sendSuggestion": "Send suggestion",
+      "sendIncident": "Send to coordination",
+      "note": "Coordination will see this text, the photos and a summary of your chat with {{agent}}."
+    }
+  }
+}

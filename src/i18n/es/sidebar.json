@@ -12,6 +12,7 @@
     "invoice": "Factura",
     "voucher": "Voucher",
     "voucherAdmin": "Voucher admin",
+    "tickets": "Tickets",
     "profile": "Perfil"
   },
   "actions": {

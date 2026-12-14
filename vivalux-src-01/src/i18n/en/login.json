@@ -1,0 +1,135 @@
+{
+  "header": {
+    "help": "Need help?"
+  },
+  "hero": {
+    "line1": "Your route,",
+    "line2": "your team,",
+    "line3": "all in one place.",
+    "text": "Access Vivalux's tour management platform and keep all the information about your groups, itineraries and experiences with you, always.",
+    "motto": "Together we create unforgettable experiences"
+  },
+  "features": {
+    "manage": {
+      "title": "Manage your tours",
+      "text": "Itineraries, schedules and participants."
+    },
+    "group": {
+      "title": "Access your group",
+      "text": "Details, notes and real-time changes."
+    },
+    "pocket": {
+      "title": "Everything in your pocket",
+      "text": "From any device."
+    }
+  },
+  "tabs": {
+    "login": "Sign in",
+    "signup": "Create account"
+  },
+  "loginForm": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to your Vivalux Tour Manager account.",
+    "email": "Email address",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot your password?",
+    "submit": "Sign in"
+  },
+  "signupForm": {
+    "title": "Join the team",
+    "subtitle": "Create your Vivalux Tour Manager guide account.",
+    "name": "Full name",
+    "email": "Email address",
+    "password": "Password",
+    "confirm": "Confirm password",
+    "submit": "Create account"
+  },
+  "password": {
+    "show": "Show password",
+    "hide": "Hide password"
+  },
+  "errors": {
+    "missingLogin": "Enter your email and password.",
+    "missingSignup": "Please fill in all fields.",
+    "passwordMismatch": "Passwords do not match.",
+    "passwordShort": "Password must be at least {{min}} characters long."
+  },
+  "success": {
+    "signup": "Account created. Check your email and confirm your account to sign in."
+  },
+  "google": "Continue with Google",
+  "restricted": "For authorized guides only",
+  "footer": {
+    "tagline": "Belgium, lived with charm."
+  },
+  "modal": {
+    "close": "Close"
+  },
+  "validation": {
+    "invalidEmail": "Enter a valid email address."
+  },
+  "notices": {
+    "linkExpired": "The link has expired or was already used. Request a new one from \"Forgot your password?\"."
+  },
+  "signupSent": {
+    "title": "Account created. We've sent a confirmation email to:",
+    "hint": "Is that correct? If you don't see it within a few minutes, check your spam folder. If you mistyped it, create the account again with the correct email."
+  },
+  "support": {
+    "title": "Need help?",
+    "subtitle": "Tell us what's wrong and we'll get back to you as soon as possible.",
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone number (optional)",
+    "message": "Describe your problem",
+    "messagePlaceholder": "Tell us what is happening, on which screen and what you were doing...",
+    "attachments": "Screenshots or photos",
+    "addFile": "Add image",
+    "removeFile": "Remove image",
+    "maxFiles": "Up to {{max}} images.",
+    "submit": "Send",
+    "errors": {
+      "missing": "Fill in your name, email and a description of the problem.",
+      "fileType": "Only images are allowed.",
+      "tooBig": "The images are too large. Remove one and try again.",
+      "send": "The message could not be sent. Please try again in a few minutes."
+    },
+    "success": {
+      "title": "Message sent",
+      "text": "We've received your request. We'll reply to:"
+    }
+  },
+  "forgot": {
+    "title": "Reset your password",
+    "subtitle": "Enter your email and we'll send you a link to create a new password.",
+    "email": "Email address",
+    "submit": "Send link",
+    "back": "Back to sign in",
+    "errors": {
+      "missingEmail": "Enter your email address.",
+      "notFound": "There is no account registered with this email address.",
+      "rateLimit": "You've requested too many links. Wait a minute and try again.",
+      "generic": "The email could not be sent. Please try again in a few minutes."
+    },
+    "success": {
+      "title": "Check your email",
+      "text": "We've sent a link to change your password to:",
+      "hint": "Not your email? Tap \"Use a different email\" and fix it. If you don't see it within a few minutes, check your spam folder.",
+      "other": "Use a different email"
+    }
+  },
+  "reset": {
+    "title": "Create your new password",
+    "subtitle": "Choose a new password for your account.",
+    "password": "New password",
+    "confirm": "Confirm new password",
+    "submit": "Save password",
+    "errors": {
+      "missing": "Fill in both fields.",
+      "same": "The new password must be different from the previous one.",
+      "weak": "That password is too weak. Choose a stronger one.",
+      "generic": "The password could not be changed. Request a new link and try again."
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "header": {
+    "help": "Hulp nodig?"
+  },
+  "hero": {
+    "line1": "Jouw route,",
+    "line2": "jouw team,",
+    "line3": "op één plek.",
+    "text": "Log in op het tourbeheerplatform van Vivalux en heb alle informatie over je groepen, reisschema's en ervaringen altijd bij de hand.",
+    "motto": "Samen creëren we onvergetelijke ervaringen"
+  },
+  "features": {
+    "manage": {
+      "title": "Beheer je tours",
+      "text": "Reisschema's, uurroosters en deelnemers."
+    },
+    "group": {
+      "title": "Ga naar je groep",
+      "text": "Details, notities en wijzigingen in realtime."
+    },
+    "pocket": {
+      "title": "Alles in je broekzak",
+      "text": "Vanaf elk apparaat."
+    }
+  },
+  "tabs": {
+    "login": "Inloggen",
+    "signup": "Account aanmaken"
+  },
+  "loginForm": {
+    "title": "Welkom terug",
+    "subtitle": "Log in op je Vivalux Tour Manager-account.",
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "remember": "Onthoud mij",
+    "forgot": "Wachtwoord vergeten?",
+    "submit": "Inloggen"
+  },
+  "signupForm": {
+    "title": "Word deel van het team",
+    "subtitle": "Maak je Vivalux Tour Manager-gidsaccount aan.",
+    "name": "Volledige naam",
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "confirm": "Bevestig wachtwoord",
+    "submit": "Account aanmaken"
+  },
+  "password": {
+    "show": "Wachtwoord tonen",
+    "hide": "Wachtwoord verbergen"
+  },
+  "errors": {
+    "missingLogin": "Vul je e-mailadres en wachtwoord in.",
+    "missingSignup": "Vul alle velden in.",
+    "passwordMismatch": "De wachtwoorden komen niet overeen.",
+    "passwordShort": "Het wachtwoord moet minstens {{min}} tekens bevatten."
+  },
+  "success": {
+    "signup": "Account aangemaakt. Controleer je e-mail en bevestig je account om in te loggen."
+  },
+  "google": "Doorgaan met Google",
+  "restricted": "Alleen voor geautoriseerde gidsen",
+  "footer": {
+    "tagline": "België, beleefd met charme."
+  },
+  "modal": {
+    "close": "Sluiten"
+  },
+  "validation": {
+    "invalidEmail": "Voer een geldig e-mailadres in."
+  },
+  "notices": {
+    "linkExpired": "De link is verlopen of al gebruikt. Vraag een nieuwe aan via 'Wachtwoord vergeten?'."
+  },
+  "signupSent": {
+    "title": "Account aangemaakt. We hebben een bevestigingsmail gestuurd naar:",
+    "hint": "Klopt dit adres? Zie je de e-mail na een paar minuten niet, controleer dan je spammap. Heb je je e-mailadres verkeerd getypt, maak dan opnieuw een account aan met het juiste adres."
+  },
+  "support": {
+    "title": "Hulp nodig?",
+    "subtitle": "Vertel ons wat er aan de hand is en we reageren zo snel mogelijk.",
+    "name": "Volledige naam",
+    "email": "E-mailadres",
+    "phone": "Telefoonnummer (optioneel)",
+    "message": "Beschrijf je probleem",
+    "messagePlaceholder": "Leg uit wat er gebeurt, op welk scherm en wat je aan het doen was...",
+    "attachments": "Screenshots of foto's",
+    "addFile": "Afbeelding toevoegen",
+    "removeFile": "Afbeelding verwijderen",
+    "maxFiles": "Maximaal {{max}} afbeeldingen.",
+    "submit": "Versturen",
+    "errors": {
+      "missing": "Vul je naam, e-mailadres en de beschrijving van het probleem in.",
+      "fileType": "Alleen afbeeldingen zijn toegestaan.",
+      "tooBig": "De afbeeldingen zijn te groot. Verwijder er een en probeer het opnieuw.",
+      "send": "Het bericht kon niet worden verzonden. Probeer het over enkele minuten opnieuw."
+    },
+    "success": {
+      "title": "Bericht verzonden",
+      "text": "We hebben je bericht ontvangen. We antwoorden naar:"
+    }
+  },
+  "forgot": {
+    "title": "Wachtwoord herstellen",
+    "subtitle": "Voer je e-mailadres in en we sturen je een link om een nieuw wachtwoord te kiezen.",
+    "email": "E-mailadres",
+    "submit": "Link versturen",
+    "back": "Terug naar inloggen",
+    "errors": {
+      "missingEmail": "Voer je e-mailadres in.",
+      "notFound": "Er is geen account geregistreerd met dit e-mailadres.",
+      "rateLimit": "Je hebt te veel links aangevraagd. Wacht een minuut en probeer het opnieuw.",
+      "generic": "De e-mail kon niet worden verzonden. Probeer het over enkele minuten opnieuw."
+    },
+    "success": {
+      "title": "Controleer je e-mail",
+      "text": "We hebben een link om je wachtwoord te wijzigen gestuurd naar:",
+      "hint": "Is dit niet je e-mailadres? Kies 'Ander e-mailadres gebruiken' en corrigeer het. Zie je de e-mail na een paar minuten niet, controleer dan je spammap.",
+      "other": "Ander e-mailadres gebruiken"
+    }
+  },
+  "reset": {
+    "title": "Kies een nieuw wachtwoord",
+    "subtitle": "Kies een nieuw wachtwoord voor je account.",
+    "password": "Nieuw wachtwoord",
+    "confirm": "Bevestig nieuw wachtwoord",
+    "submit": "Wachtwoord opslaan",
+    "errors": {
+      "missing": "Vul beide velden in.",
+      "same": "Het nieuwe wachtwoord moet verschillen van het vorige.",
+      "weak": "Dit wachtwoord is te zwak. Kies een sterker wachtwoord.",
+      "generic": "Het wachtwoord kon niet worden gewijzigd. Vraag een nieuwe link aan en probeer het opnieuw."
+    }
+  }
+}

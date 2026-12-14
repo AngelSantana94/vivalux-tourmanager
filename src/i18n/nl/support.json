@@ -1,0 +1,135 @@
+{
+  "admin": {
+    "title": "Tickets",
+    "subtitle": "Incidenten en suggesties van de gidsen",
+    "kpi": {
+      "open": "Open",
+      "inProgress": "In behandeling",
+      "urgent": "Dringend"
+    },
+    "statusFilter": {
+      "active": "In afwachting",
+      "open": "Open",
+      "in_progress": "In behandeling",
+      "resolved": "Opgelost",
+      "closed": "Gesloten",
+      "all": "Alles"
+    },
+    "kindFilter": {
+      "all": "Alles",
+      "incident": "Incidenten",
+      "suggestion": "Suggesties"
+    },
+    "loadError": "De tickets konden niet worden geladen: {{error}}",
+    "empty": "Niets te zien.",
+    "guideFallback": "Gids",
+    "detail": {
+      "dialogLabel": "Ticket {{number}}",
+      "title": "Ticket #{{number}}",
+      "close": "Sluiten",
+      "noContact": "Geen contactgegevens",
+      "whatsapp": "WhatsApp",
+      "tour": "Tour",
+      "previousChat": "Eerdere chat met de assistent",
+      "statusLabel": "Status",
+      "priorityLabel": "Prioriteit",
+      "replyLabel": "Antwoord voor de gids",
+      "replyPlaceholder": "De gids ziet het onder «Mijn tickets» en krijgt een melding.",
+      "saved": "Opgeslagen",
+      "save": "Wijzigingen opslaan"
+    }
+  },
+  "status": {
+    "open": "Open",
+    "in_progress": "In behandeling",
+    "resolved": "Opgelost",
+    "closed": "Gesloten"
+  },
+  "kind": {
+    "incident": "Incident",
+    "suggestion": "Suggestie"
+  },
+  "category": {
+    "tour": "Tour",
+    "app": "App",
+    "pagos": "Betalingen",
+    "cuenta": "Account",
+    "otro": "Overig"
+  },
+  "priority": {
+    "normal": "Normaal",
+    "urgent": "Dringend",
+    "urgentBadge": "DRINGEND"
+  },
+  "errors": {
+    "bad_format": "Ongeldig afbeeldingsformaat. Gebruik JPG, PNG of WebP.",
+    "photo_failed": "De foto kon niet worden verwerkt.",
+    "no_session": "Je sessie is verlopen. Log opnieuw in.",
+    "required": "Vul een onderwerp en een beschrijving in.",
+    "send": "Verzenden mislukt. Probeer het opnieuw."
+  },
+  "help": {
+    "fabTitle": "Hulp (sleep me weg als ik in de weg zit)",
+    "fabLabel": "Hulp openen",
+    "back": "Terug",
+    "subtitle": "Hulp · TourManager",
+    "close": "Sluiten",
+    "home": {
+      "greeting": "Hallo, ik ben {{agent}}. Waarmee kan ik helpen?",
+      "problemTitle": "Ik heb een probleem",
+      "problemDesc": "Een vraag of iets dat niet werkt",
+      "suggestionTitle": "Ik wil iets voorstellen",
+      "suggestionDesc": "Een idee om de app te verbeteren",
+      "ticketsTitle": "Mijn tickets",
+      "ticketsOpen_one": "{{count}} open",
+      "ticketsOpen_other": "{{count}} open",
+      "ticketsDesc": "Wat je naar de coördinatie hebt gestuurd"
+    },
+    "sent": {
+      "title": "Naar de coördinatie gestuurd",
+      "bodyWithNumber": "Ticket #{{number}}. We laten het je hier weten zodra ze antwoorden.",
+      "body": "We laten het je hier weten zodra ze antwoorden.",
+      "viewTickets": "Mijn tickets bekijken"
+    },
+    "escalate": {
+      "suggestionAsk": "Zal ik het naar de coördinatie sturen?",
+      "incidentAsk": "Dit moet de coördinatie zien.",
+      "aiDownAsk": "Je kunt je zaak toch indienen.",
+      "unresolvedAsk": "Niet opgelost?",
+      "suggestionBtn": "Controleren en suggestie versturen",
+      "incidentBtn": "Controleren en naar de coördinatie sturen"
+    },
+    "chat": {
+      "thinking": "{{agent}} is aan het typen…",
+      "placeholder": "Typ hier…",
+      "send": "Verzenden",
+      "greetingProblem": "Ik ben {{agent}}. Vertel me wat er aan de hand is en we zoeken het samen uit. Als het niet lukt, geven we het door aan de coördinatie.",
+      "greetingSuggestion": "Ik ben {{agent}}. Vertel me je idee of wat je aan de app zou verbeteren en ik geef het door aan de coördinatie.",
+      "aiDown": "Dit onderdeel is in testfase en heeft een beperkt aantal vragen, die voorlopig op zijn. Probeer het later opnieuw. Ondertussen kun je je zaak vanaf hier naar de coördinatie sturen.",
+      "genericError": "Ik kon niet antwoorden. Probeer het opnieuw."
+    },
+    "chips": {
+      "noConfirm": "Ik kan een tour niet bevestigen",
+      "voucher": "Ik vind niet waar ik de voucher kan uploaden",
+      "email": "Ik weet niet met welk e-mailadres ik moet inloggen"
+    },
+    "my": {
+      "empty": "Je hebt nog geen tickets verstuurd.",
+      "coordReply": "Antwoord van de coördinatie"
+    },
+    "form": {
+      "subject": "Onderwerp",
+      "description": "Wat is er gebeurd",
+      "topic": "Thema",
+      "urgency": "Urgentie",
+      "urgentWithTour": "Dringend (tour binnen 24 u)",
+      "relatedTour": "Gerelateerde tour (optioneel)",
+      "photos": "Foto's (optioneel, max. {{max}})",
+      "removePhoto": "Foto verwijderen",
+      "addPhoto": "Toevoegen",
+      "sendSuggestion": "Suggestie versturen",
+      "sendIncident": "Naar de coördinatie sturen",
+      "note": "De coördinatie ziet deze tekst, de foto's en een samenvatting van je chat met {{agent}}."
+    }
+  }
+}

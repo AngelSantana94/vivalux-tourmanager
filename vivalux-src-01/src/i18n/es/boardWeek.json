@@ -1,0 +1,19 @@
+{
+  "period": "franja",
+  "days": {
+    "mon": "lun.",
+    "tue": "mar.",
+    "wed": "mié.",
+    "thu": "jue.",
+    "fri": "vie.",
+    "sat": "sáb.",
+    "sun": "dom."
+  },
+  "empty": "Sin tours esta semana",
+  "card": {
+    "unknownOperator": "Operador sin identificar",
+    "noOperator": "Sin operador",
+    "flagAlt": "Bandera de España",
+    "pax": "pax: {{pax}}"
+  }
+}

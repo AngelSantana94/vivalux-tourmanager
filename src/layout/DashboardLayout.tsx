@@ -1,63 +1,30 @@
 import { useEffect, useState } from "react";
-import Navbar from "./Navigation/Navbar";
-import Sidebar from "./Navigation/Sidebar";
-import MobileMenu from "./Navigation/MobileMenu";
-import CalendarView from "../Calendars/CalendarView";
-import Consultor from "./Navigation/Consultor";
-import MetricsView from "../Metrics/MetricsView";
-import GuideAvailabilityBase from "../Availability/GuideAvailabilityBase";
-import GuidesView from "../guides/GuidesView";
-import BillingView from "../Billing/BillingView";
-import Voucher from "../Billing/Voucher/GenerarVoucher";
-import VoucherAdmin from "../Billing/Voucher/GenerarVoucherAdmin";
-import DirectoryView from "../Directory/DirectoryView";
-import AdminTickets from "../Support/AdminTickets";
-import GuideHelp from "../Support/GuideHelpWidget";
-import { fetchIsAdmin } from "../Calendars/Services/Supabase.adapter";
-import { NavigationIntentProvider } from "../Notifications/NavegationIntent";
-import { NotificationsProvider } from "../Notifications/UseNotifications";
-
-export type ActiveView =
-  | "calendario"
-  | "metricas"
-  | "disponibilidad"
-  | "guias"
-  | "facturacion"
-  | "voucher"
-  | "voucheradmin"
-  | "directorio"
-  | "tickets";
+import { useAuth } from "../features/auth";
+import { CalendarView } from "../features/calendars";
+import { MetricsView } from "../features/metrics";
+import { GuideAvailabilityBase } from "../features/availability";
+import { GuidesView } from "../features/guides";
+import { BillingView, Voucher, VoucherAdmin } from "../features/billing";
+import { DirectoryView } from "../features/directory";
+import { AdminTickets } from "../features/support";
+import {
+  NavigationIntentProvider,
+  NotificationsProvider,
+} from "../features/notifications";
+import Navbar from "./Navbar";
+import Sidebar from "./Sidebar";
+import MobileMenu from "./MobileMenu";
+import Assistants from "./Assistants";
+import { applyTheme } from "./useTheme";
+import type { ActiveView } from "./types";
 
 function DashboardLayout() {
   const [activeView, setActiveView] = useState<ActiveView>("calendario");
+  const { isAdmin } = useAuth();
 
-  const [isAdmin, setIsAdmin] = useState(false);
-
+  // Tema: el guardado por la persona o, si no hay, el del sistema.
   useEffect(() => {
-    let cancelled = false;
-    fetchIsAdmin()
-      .then((v) => {
-        if (!cancelled) setIsAdmin(v);
-      })
-      .catch(() => {
-        if (!cancelled) setIsAdmin(false);
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  useEffect(() => {
-    const saved = localStorage.getItem("theme");
-    if (saved) {
-      document.documentElement.setAttribute("data-theme", saved);
-    } else {
-      const isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      document.documentElement.setAttribute(
-        "data-theme",
-        isDark ? "dark" : "light",
-      );
-    }
+    applyTheme();
   }, []);
 
   const renderView = () => {
@@ -74,9 +41,9 @@ function DashboardLayout() {
         return <BillingView />;
       case "voucher":
         return <Voucher />;
-      case "voucheradmin": //
+      case "voucheradmin":
         return <VoucherAdmin />;
-      case "directorio": //
+      case "directorio":
         return <DirectoryView />;
       case "tickets":
         // Solo coordinación. La RLS ya protege los datos; esto evita
@@ -121,9 +88,7 @@ function DashboardLayout() {
           <div className="lg:hidden">
             <MobileMenu activeView={activeView} onNavigate={setActiveView} />
           </div>
-          {/* Mila: solo coordinación. Nora: solo guías (se oculta sola si eres admin). */}
-          {isAdmin && <Consultor />}
-          <GuideHelp />
+          <Assistants />
         </div>
       </NotificationsProvider>
     </NavigationIntentProvider>

@@ -1,0 +1,13 @@
+{
+  "prevMonth": "Vorige maand",
+  "nextMonth": "Volgende maand",
+  "days": {
+    "mon": "M",
+    "tue": "D",
+    "wed": "W",
+    "thu": "D",
+    "fri": "V",
+    "sat": "Z",
+    "sun": "Z"
+  }
+}
